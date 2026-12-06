@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T18:11:12",
-  "total": 3305,
+  "updated_at": "2026-12-07T00:11:01",
+  "total": 3308,
   "items": [
     {
       "source": "hema",
@@ -86392,6 +86392,89 @@
       ],
       "raw": {
         "episodes": 100
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7712033808647736344",
+      "standard_title": "白月天后第三季",
+      "aliases": [
+        "白月天后",
+        "白月天后3"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全161集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-novel.byteimg.com/novel-pic/05d478cc1d5a60f47d0dbc3151132238~tplv-shrink:640:0.image",
+      "intro": "文娱断层蓝星的江白，靠着全能影后闯荡。他双线运营男女账号，一边冲击男声赛道，一边以女装江白芷的身份闯荡好声音，还接下古装剧女一号。沉浸式体验角色人生解锁神级演技，在剧组闹出诸多趣味乌龙。兼顾日常、综艺舞台与拍戏片场，一边和系统斗智斗勇薅奖励，一边收割超高人气。还要上演高能身份来回切换，爆笑不断，在娱乐圈稳步向前成长。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7712033808647736344",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 161
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7713049577930099774",
+      "standard_title": "捡个瞎子他背棺斩诸神第十一季",
+      "aliases": [
+        "捡个瞎子他背棺斩诸神"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全131集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-novel.byteimg.com/novel-pic/3eac73e510529839fe3ee661d29a7420~tplv-shrink:640:0.image",
+      "intro": "历经重重考验，林枫终于找回过往，与师兄师姐重聚，携手同伴化解仙界危机。登临天尊之位，他不忘守护初心，重定公平秩序，让四海重归安宁。得知师尊仍在远方守护苍生，他也有了新的前行方向。但此刻，他最想见的，是湖畔等候的云瑶。放下荣耀，重返故乡，他轻轻蒙住她的双眼“瑶儿，你猜猜我是谁？”久别重逢，初心如故。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7713049577930099774",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 131
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7714247865572264984",
+      "standard_title": "穿书修仙寻回机缘稳步踏上仙途第一季",
+      "aliases": [
+        "穿书修仙寻回机缘稳步踏上仙途",
+        "穿书修仙寻回机缘稳步踏上仙途1"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全161集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p6-novel.byteimg.com/novel-pic/875738c3065ac0e19d1ea0b3ad919a46~tplv-shrink:640:0.image",
+      "intro": "林思瑶拿走了原本属于我的一块石头。我把石头找了回来，可这只是第一步。眼看林家和汪家步步紧逼，我把知道的事告诉家人，和他们一起商量出路。在朋友的帮助下，我们离开万青城，拜师学艺，终于有机会过上自己想要的日子。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7714247865572264984",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 161
       }
     }
   ]
