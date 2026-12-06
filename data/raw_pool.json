@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-07T00:11:01",
-  "total": 3308,
+  "updated_at": "2026-12-07T06:12:14",
+  "total": 3311,
   "items": [
     {
       "source": "hema",
@@ -86475,6 +86475,84 @@
       ],
       "raw": {
         "episodes": 161
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7712529211008748569",
+      "standard_title": "听懂兽语万灵助我",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全145集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-novel.byteimg.com/novel-pic/d3a3483b8dba068330d3bde40c8b92be~tplv-shrink:640:0.image",
+      "intro": "秦晓宇意外觉醒兽语，救下流浪狗旺财后获千年人参暴富。他靠旺财的特殊本领接连捡漏，还帮动物园救助虎母子，得翡翠原石。之后他结识女总裁姜雨荷，前妻田巧巧与奸夫陈杰不断上门纠缠刁难。秦晓宇凭借能听懂动物心声的异能与旺财相助，化解一次次危机，对抗反派，开启逆袭人生。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7712529211008748569",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 145
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7712786495634934846",
+      "standard_title": "半杯醉话满纸谎言",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全96集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-novel.byteimg.com/novel-pic/e097e642b9ef56f95ead2beff8a1bfda~tplv-shrink:640:0.image",
+      "intro": "讲述许川在一次同学聚会后，着手处理婚姻中的信任与家庭财务问题。在家人的支持和律师的协助下，他核实事实，通过协商与法律程序解决相关争议，在维护自身权益的同时尊重他人隐私，为过往生活作出理性的选择。经历相似困境的程夏，也逐渐重拾信心，筹备花艺工作室；许川则重新投入职业学习，认真规划未来。故事围绕诚信、责任与尊重展开，展现普通人在面对生活挫折时，依靠亲友支持、理性解决问题、积极重建生活的成长过程。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7712786495634934846",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 96
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7713248017771400216",
+      "standard_title": "重生八零离婚后我靠赶海起家第六季",
+      "aliases": [
+        "重生八零离婚后我靠赶海起家",
+        "重生八零离婚后我靠赶海起家6"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全229集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-novel.byteimg.com/novel-pic/56196a6a00636ab54328c6b93f714a3c~tplv-shrink:640:0.image",
+      "intro": "重生渔家媳妇符婉。绝境之下吞下鱼珍珠的符婉觉醒水下呼吸的异能。她抓住机会当众反抗果断离婚，带着女儿沈铃铃回到风雨飘摇的娘家。父亲葬身大海，哥哥遭魔鬼鱼蛰伤重伤卧床，家中生计艰难，符婉不向命运低头，靠着珍珠赋予的特殊能力，披上祖传鲛衣闯向大海，赶海捕鱼、打捞海货，挣钱医治兄长，守护女儿与家人，在波涛大海之中搏出属于自己的新生",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7713248017771400216",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 229
       }
     }
   ]
