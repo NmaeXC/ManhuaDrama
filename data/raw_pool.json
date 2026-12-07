@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T00:11:40",
-  "total": 3451,
+  "updated_at": "2026-12-08T06:11:21",
+  "total": 3453,
   "items": [
     {
       "source": "hema",
@@ -90261,6 +90261,59 @@
       ],
       "raw": {
         "episodes": 142
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7713139151289191486",
+      "standard_title": "七零岁月有你正好第三季",
+      "aliases": [
+        "七零岁月有你正好",
+        "七零岁月有你正好3"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全219集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-novel.byteimg.com/novel-pic/31b2602ecbb8deecf69edbe1e40a7eac~tplv-shrink:640:0.image",
+      "intro": "前世错付一生，苏念念带着遗憾离世，再睁眼竟回到1976年。这一世，她毅然告别原生家庭，奔赴东北下乡，带着灵泉空间和一身医术，开启崭新人生。重逢顾南，她主动靠近、携手相守，治愈家人、收获真心。两人终于把曾经的遗憾，过成了此生最好的幸福。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7713139151289191486",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 219
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7713960637784673342",
+      "standard_title": "隐退长媳反手掀翻棋局",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全100集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p6-novel.byteimg.com/novel-pic/7281fc0055b1132afe8407e0884ed61d~tplv-shrink:640:0.image",
+      "intro": "前世操盘千亿的姜晚棠重生嫁入司家，只想打麻将吃冰淇淋，输牌就找教授丈夫报销雪糕。千门八将设五十亿杀猪盘逼交控股权，公公愿坐牢留后路，全家誓死护她。姜晚棠飞牌断笔喝破骗局，带司承礼、司承安、司承泽反手掀翻老千局，守住司家三十年基业，仍做被全家宠着的闲人长媳。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7713960637784673342",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 100
       }
     }
   ]
