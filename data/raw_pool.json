@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T00:12:15",
-  "total": 3548,
+  "updated_at": "2026-12-09T06:10:27",
+  "total": 3559,
   "items": [
     {
       "source": "hema",
@@ -92808,6 +92808,308 @@
       ],
       "raw": {
         "episodes": 174
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7714981447332793369",
+      "standard_title": "我都元婴期了你跟我说开学第六季",
+      "aliases": [
+        "我都元婴期了你跟我说开学",
+        "我都元婴期了你跟我说开学6"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全245集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p6-novel.byteimg.com/novel-pic/ff4b2d042cd6a2c068dd39ff24719721~tplv-shrink:640:0.image",
+      "intro": "修士宁尘于小南天界征战，击溃敌对神宫势力，化解多方危机。他四处游历秘境，搜寻珍稀机缘宝物，不断打磨修为。一边壮大纯阳无极宫，扶持武道龙门，守护门下众人；又意外探知跨界传送阵的隐秘，筹谋应对灵界潜藏的巨大威胁，一步步为自身未来铺路。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7714981447332793369",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 245
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7714997867454155838",
+      "standard_title": "山野杏林助乡兴家第二季",
+      "aliases": [
+        "山野杏林助乡兴家",
+        "山野杏林助乡兴家2"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全201集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-novel.byteimg.com/novel-pic/0d65917808416a17ad05547bb278d70e~tplv-shrink:640:0.image",
+      "intro": "绿水村青年赵八两意外落水，血沾玉石，得神农神魂入脑，从此识百草、通医术、力气大增，还觉醒甘霖秘术。他靠采药、种药、种菜和收土鸡迅速致富，与李诗筠合作供货，承包天峰山，帮孙桂兰渡难关，也一次次出手救人。周婷给他立下修通村路、让她父亲点头两个条件，两人在斗嘴中渐生情愫。赵八两一边创业，一边化解修路、人心与家庭难题，从村里混小子成长为有担当的带头人。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7714997867454155838",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 201
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7715002315249290265",
+      "standard_title": "帝渊之路我竟是九帝传人第六季",
+      "aliases": [
+        "帝渊之路我竟是九帝传人",
+        "帝渊之路我竟是九帝传人6"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全197集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-novel.byteimg.com/novel-pic/98496af6c054b55a2152f94f1bd8375d~tplv-shrink:640:0.image",
+      "intro": "渡劫境修士江若尘意外身陷法则特殊的死魂城，此地强者林立，各方势力彼此博弈倾轧。他凭借自身见识与手中奇物，在凶险环境中步步求生，结识境遇坎坷的封王青璃，携手应对紫云源气灾害、穷凶极恶的魔物与各怀算计的各路强者。江若尘化解多场危机，破解重重圈套，在历练中不断磨砺自身实力。随着机缘降临，他获得封王晋升的机会，同时继续寻找故人下落，等待无量风暴到来，谋求重返原世界的出路。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7715002315249290265",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 197
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7715008019116870680",
+      "standard_title": "荒年全村啃树皮我有系统满仓肉第四季",
+      "aliases": [
+        "荒年全村啃树皮我有系统满仓肉",
+        "荒年全村啃树皮我有系统满仓肉4"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全125集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p6-novel.byteimg.com/novel-pic/95f19f9b4bba08a9d41a1bf1185a4607~tplv-shrink:640:0.image",
+      "intro": "现代女子程弯弯一觉醒来，成了灾年大河村的农妇，带四子靠系统的交易商城求生。她回绝沈县令提亲，靠卖卤肉兴家、收留逃出青楼的曹莹莹、供儿子贩布，带全村种出再生稻。儿子遭黑武行毒打，程弯弯程弯弯告到县衙、扳倒黑店。恶奴假扮官差强抢曹莹莹，程弯弯拼死保护。再生稻收到皇帝嘉奖，全村赏田三千亩，程弯弯被封九品孺人。有了官身，程弯弯誓要在这异世闯出一番天地，带家人过上好日子！",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7715008019116870680",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 125
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7715034488169843737",
+      "standard_title": "东北媳妇有点小俏皮第二季",
+      "aliases": [
+        "东北媳妇有点小俏皮",
+        "东北媳妇有点小俏皮2"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全178集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-novel.byteimg.com/novel-pic/885847c23adcacb6c56495c99ffae834~tplv-shrink:640:0.image",
+      "intro": "东北姑娘郑梦瑶风风火火、活得通透，张罗着镇上的直播生意，把日子过得热气腾腾。京市青年白皓轩认准了她，追到东北，从闹笑话的外乡人，慢慢融进这个烟火气十足的家。可偏心的奶奶和二叔一家，总打着“亲情”旗号来打秋风，蹭饭、争养老、惦记房产彩礼，花样不断。郑梦瑶从不内耗，和泼辣护短的妈、老实心软的爸拧成一股绳，见招拆招，护住家业和身边人。热炕头有笑有泪，这家人的日子，谁也惹不起。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7715034488169843737",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 178
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7715057727172529214",
+      "standard_title": "斩神官神灾之体第八季",
+      "aliases": [
+        "斩神官神灾之体",
+        "斩神官神灾之体8"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全132集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p6-novel.byteimg.com/novel-pic/c163090c8bcfadb0a19ed10ff4aa9b7f~tplv-shrink:640:0.image",
+      "intro": "秦陌在诸神环伺的世界中逆势崛起的故事。秦陌率众在三羊郡硬撼三羊法神，绝境中麒麟战甲吞血加持，破腹反杀，亮出可吃神御神的神灾之体。他压服大周皇族，分身屠龙擒皇子，收编诸神，建立放牧诸神的秩序。木神句芒发动神潮，王城决战，城隍陨落",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7715057727172529214",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 132
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7715062773260291097",
+      "standard_title": "渔家巧娘赶海持家烟火暖第五季",
+      "aliases": [
+        "渔家巧娘赶海持家烟火暖",
+        "渔家巧娘赶海持家烟火暖5"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全171集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-novel.byteimg.com/novel-pic/e75aec22e01383aaf1b52978bd34fe4f~tplv-shrink:640:0.image",
+      "intro": "沈鸢替姐下嫁渔夫！面对恶意上门闹事的邻居？沈鸢霸气震慑全村！面对替姐下嫁的老实男人。别人弃如敝履的滩涂海货，在她眼中皆是金银。赶海挖宝，海参鲍鱼捡不停，凭一己之力赚得盆满钵满。瘸腿相公目瞪口呆，我到底娶了个什么厉害媳妇",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7715062773260291097",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 171
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7715072724376226841",
+      "standard_title": "入侵从无限列车开始求生当锦鲤第六季",
+      "aliases": [
+        "入侵从无限列车开始求生当锦鲤",
+        "入侵从无限列车开始求生当锦鲤6"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全117集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-novel.byteimg.com/novel-pic/2c9ac0a2f4df01e4d65f18dc332e1a52~tplv-shrink:640:0.image",
+      "intro": "普通人明初意外坠入无限列车，闯入危机四伏的丧尸末世。她手握S级行李箱天赋与逆天锦鲤体质，不靠蛮力硬拼，主打疯狂进货囤物资。在求生路上，她结识特种兵王哥、武警徐若一众队友，一边收集武器粮食，一边对抗邪恶天目组织，还要守护身世神秘的婴儿一一。一次次死里逃生，收集线索对抗危机，完成生存任务之后她重返现实，可现实世界的末日阴影才刚刚拉开序幕",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7715072724376226841",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 117
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7715087551366712345",
+      "standard_title": "失踪八年回归妻子全家装富护我",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全75集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p6-novel.byteimg.com/novel-pic/76b6f6a45fbed3376bbaed5cceeb568a~tplv-shrink:640:0.image",
+      "intro": "陆言深空难失踪八年，失忆间白手建起东大集团。恢复记忆后，他伪装落魄归来，暗中探访旧日家人。妻子独力支撑的知言科技正遭外部势力围猎，而她多年坚守陆家、照料老小，从未言弃。随着调查深入，层层真相远超预料。陆言深能否查明原委，又将为陆家带来怎样的新局面？",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7715087551366712345",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 75
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7715276349849472062",
+      "standard_title": "父皇您别再逼我做皇帝了第十季",
+      "aliases": [
+        "父皇您别再逼我做皇帝了",
+        "父皇您别再逼我做皇帝了10"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全150集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p6-novel.byteimg.com/novel-pic/4cfb5fff699ab5d45530da4b99132e29~tplv-shrink:640:0.image",
+      "intro": "太子楚霄看穿世家垄断仕途、儒生固步自封，力排众议开办大夏书院，算学格物、地理律法、骑射体魄，文武兼修，寒门子弟免费入学、管吃管住。他倚锦衣卫整肃贪腐，民心渐聚。梁国嘉宁公主姜瑶借联姻之名潜入京城，混进书院暗访，见文教昌明、国力鼎盛，惊叹之余暗中传书本国。她被伯爷萧南带入内院，却不知那位众将躬身、气度非凡的年轻身影，正是当朝太子！而楚霄早已锐利回眸，盯上了这对不请自来的客人！",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7715276349849472062",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 150
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7715354229996538942",
+      "standard_title": "千禧暖途结伴同行的时光3",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全116集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-novel.byteimg.com/novel-pic/af595b89021ec39a4b2a872ac5e3f1c5~tplv-shrink:640:0.image",
+      "intro": "期末前夕，方洛和伙伴溜去街机厅打拳皇，巧遇班长楚涵雅，恰逢老师巡查，两人躲进大头贴机惊险脱险，还留下一张合影。期末考试方洛发烧缺考，楚涵雅也故意放弃数学成绩。暑假方洛被送往乡下，偶遇内向的同班女生周薇，帮她重拾自信。城里同学误传方洛要转学，大伙凑钱想挽留他，一场热闹的少年闹剧就此上演，尽显千禧年小学生鲜活的童年日常。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7715354229996538942",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 116
       }
     }
   ]
