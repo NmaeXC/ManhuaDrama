@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T18:11:08",
-  "total": 3545,
+  "updated_at": "2026-12-09T00:12:15",
+  "total": 3548,
   "items": [
     {
       "source": "hema",
@@ -92730,6 +92730,84 @@
       ],
       "raw": {
         "episodes": 116
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7712801004130946073",
+      "standard_title": "谁也不能动我儿子",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全73集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p6-novel.byteimg.com/novel-pic/3a09921891b8ab8894ccad6bb5d96316~tplv-shrink:640:0.image",
+      "intro": "林晚晴发现问题毅然离婚，带着儿子离家出走。危难之际，她被开五金店的顾明远救下。三年前她曾随手相助的善缘，让顾明远认准她，真心接纳母子二人。林晚晴勤恳持家，温柔化解继女心结，直面前夫与婆婆纠缠，一步步站稳脚跟。昔日轻视她的哥嫂，眼见她日子红火，悔不当初。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7712801004130946073",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 73
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7713254833129524249",
+      "standard_title": "天后归来3天后的作曲家老公",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全106集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-novel.byteimg.com/novel-pic/32c200155ad2659aca5b0a79bd3659b1~tplv-shrink:640:0.image",
+      "intro": "凌飞刚穿越，就被落魄小天后拉上车，”跟我假结婚，包吃包住，每月给你五万零花钱“。凌飞”成交“。从此，娱乐圈多了一个可怕的传说，只要洛晓依的老公哪天不打游戏了，整个乐坛和文坛都得抖三抖！婚后2年，两人有了一个可爱的女儿，朵朵。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7713254833129524249",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 106
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7714997694128720958",
+      "standard_title": "她自夜而来第五季",
+      "aliases": [
+        "她自夜而来",
+        "她自夜而来5"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全174集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-novel.byteimg.com/novel-pic/ad28a79b64d0d03717bf9660418f0da1~tplv-shrink:640:0.image",
+      "intro": "澜九自境外归来，揭开身世过往。她并非姜家亲女，澜门的成长经历磨砺出她坚韧的性格。她与兄长们开展一场关于人心的赌局，既要应对澜门内部错综复杂的局面，也收获傅铮的深情、秦方好真挚的友谊。迟家兄弟远渡寻找亲人，一众角色在命运纠葛中，找寻属于自己的归宿与前路。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7714997694128720958",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 174
       }
     }
   ]
