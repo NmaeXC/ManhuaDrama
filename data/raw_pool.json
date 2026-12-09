@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T12:10:59",
-  "total": 3609,
+  "updated_at": "2026-12-09T18:11:14",
+  "total": 3615,
   "items": [
     {
       "source": "hema",
@@ -94416,6 +94416,162 @@
       ],
       "raw": {
         "episodes": 77
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7709439797655243800",
+      "standard_title": "装穷试婿给最穷的女婿百亿",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全63集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-novel.byteimg.com/novel-pic/2d18a527aaf6bc10a4e91a1a8c9e815d~tplv-shrink:640:0.image",
+      "intro": "百味轩集团董事长周国栋扮成患病欠债的穷杂工，试探三个女婿，物色接班人。两个富裕女婿相继把他赶出门，只有小女儿周小暖和最穷的女婿陈实接他回家。陈实甚至卖掉赖以谋生的三轮车替他还债。周国栋终于亮出身份，把百亿集团交给陈实。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7709439797655243800",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 63
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7710095376518220862",
+      "standard_title": "分家只给破屋我靠掘土暴富",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全90集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-novel.byteimg.com/novel-pic/828a06f5897aac228ab2445bf06ef996~tplv-shrink:640:0.image",
+      "intro": "张志强多年悉心照顾父母，靠手艺勤恳生活。分家后住进老屋，修缮时发现疑似文物，他主动联系有关部门依法保护，受到肯定和奖励。面对亲戚误解，他不计较，用合法奖励和劳动技能创业，带动乡亲发展果园和乡村产业，帮助困难邻里，促进家庭和睦。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7710095376518220862",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 90
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7710537683054890046",
+      "standard_title": "亲爱的陆先生你捡的小玫瑰又掀桌了第二季",
+      "aliases": [
+        "亲爱的陆先生你捡的小玫瑰又掀桌了",
+        "亲爱的陆先生你捡的小玫瑰又掀桌了2"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全116集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-novel.byteimg.com/novel-pic/1fa0e7ec0dc7408a008767732ee0ed07~tplv-shrink:640:0.image",
+      "intro": "路杳杳挣脱偏心家人的桎梏，和护持她的陆时野并肩前行。她凭借智慧收集证据，揭穿温凌剽窃、伤人的所作所为，让对方接受法律制裁。她放下过往伤痛，走出原生家庭带来的伤害，勇敢追寻自我价值。陆时野也直面过往心结，两人彼此扶持，坚守本心，走向属于自己的崭新人生。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7710537683054890046",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 116
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7711702517859486745",
+      "standard_title": "重生不装富前女友哭着求复合",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全85集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p6-novel.byteimg.com/novel-pic/1ce4d762e743f332b18650592752faf0~tplv-shrink:640:0.image",
+      "intro": "前世，周宇被苏晴抛弃，放弃保研，在云顶会所当服务生，却在同学面前装了十年老板。谎言被当众揭穿，母亲的老房也被银行收走。重回分手当天，他用父亲留下的旧怀表敲开云顶大门，凭前世记忆捡漏名酒、投资新材料、拿下城南地块，创办秀宇投资。苏晴后悔求复合，他一口回绝。就在他带着家人和兄弟过上好日子时，一位京城老人循着怀表找上了门。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7711702517859486745",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 85
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7712301406828383256",
+      "standard_title": "全家用德语密谋却不知我能听懂",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全80集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-novel.byteimg.com/novel-pic/4803a975bb2196fe83a1c43e98d93cf6~tplv-shrink:640:0.image",
+      "intro": "叶知秋是隐退多年的国际顶尖技术专家，化名IRISNora，当年以技术入股手握恒川十亿股份。她为家庭放弃事业三十年，却在儿子乔迁时，意外听见丈夫顾承舟、一双儿女用德语密谋榨干她的股权逼她净身出户。丈夫转移她母亲留下的两百万给情人陈婉晴买房，还伪造签字、编造证据不断构陷她。叶知秋不再隐忍，重回职场，搜集证据对抗对手的技术剽窃、商业造假与一系列违法勾当，拨开陈年旧案迷雾，夺回属于自己的财产与尊严。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7712301406828383256",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 80
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7715040812681137176",
+      "standard_title": "乔家四姐妹各闯天涯第二季",
+      "aliases": [
+        "乔家四姐妹各闯天涯",
+        "乔家四姐妹各闯天涯2"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全217集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p6-novel.byteimg.com/novel-pic/c4ebd383965ab13b8b9a174ce7a0f337~tplv-shrink:640:0.image",
+      "intro": "八十年代的乔家屯，乔家四姐妹在家人的关爱中长大。大美遵从本心，勇敢奔赴属于自己的幸福；二凤和伴侣一同去往沪上，白手起家，一步一步安稳立足；三妹外出闯荡，在经历波折后慢慢读懂生活；盼弟潜心向学，执着奔赴求学之路。姐妹们走向四方，各自经历人生百态，却始终心系彼此，患难与共，温暖同行。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7715040812681137176",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 217
       }
     }
   ]
