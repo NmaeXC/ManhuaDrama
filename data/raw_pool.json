@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T00:12:25",
-  "total": 3665,
+  "updated_at": "2026-12-10T06:11:51",
+  "total": 3671,
   "items": [
     {
       "source": "hema",
@@ -95877,6 +95877,159 @@
       ],
       "raw": {
         "episodes": 83
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7703877944472521790",
+      "standard_title": "重返打猎我浪子回头",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全64集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/61db5d95bb51a5ad85cfac9f1db43ece~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802038286&x-signature=yzSKnX7bFMz2SsqWoYsK%2Fgp5a%2BM%3D",
+      "intro": "陈远山遭人算计坠崖，被小火凤所救，得凰印之力重回过去。重生后他幡然醒悟，直奔破庙救下正要上吊的前妻苏玉莲，跪地忏悔、以命立誓。随后他退掉与何巧云的婚事、讨回彩礼，护住临产的妻子。凭凰印进山猎猪王、采灵参、降狼群、抓盗猎，靠双手和本事一步步翻身，最终补办婚礼、挂上护山锦旗，把苦日子过成了青龙山下最硬气、最和睦的一家。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7703877944472521790",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 64
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7706108174901726270",
+      "standard_title": "权臣执心第二季",
+      "aliases": [
+        "权臣执心",
+        "权臣执心2"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全102集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/159c229575f0c7c1833d55fb1cc8c0b5~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802038286&x-signature=VGXvcSs%2B%2FFv%2FtZECFjQObdnWNF4%3D",
+      "intro": "许婉若身为落魄表亲受尽谢府排挤，她诈死脱身，在京城开药铺行医自立，暗中执掌许家巨产。谢家三房设计加害，她将计就计，令对方丑事败露、被逐出宗族。谢府大公子谢羡予早已看穿她，在她赴青州出嫁时将人掳回，名为软禁，实则为她挡下祸事。秋猎兵变，她被挟持为人质，他定计划赶来营救，却被她刺伤。谢羡予以宗子之位相逼，力排众议娶许婉若为正妻。婚后二人联手拒妾。可他对青州旧事耿耿于怀，这份偏执的心意又能护她多久？",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7706108174901726270",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 102
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7711925276585774142",
+      "standard_title": "八千变八百这席我不做了",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全60集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7b9096ca7fa16feb704a1c1daa9dc5c5~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802038287&x-signature=5XHm%2BOpJSkmvSayVPEW24DG4xEo%3D",
+      "intro": "宴席老师傅沈素芹接下侄子婚宴，辛苦筹备八十桌酒席，堂嫂一家却想让无真本事的弟弟顶替她当主厨，还将八千主厨工钱压到八百，拿亲情道德绑架她。沈素芹坚守原则果断离场，在新人恳求下按原有条件回归救场。后续对手耍手段使绊、低价抢单，她不靠人情捆绑，凭过硬手艺、靠谱的团队站稳脚跟，打出“素芹家宴”的口碑，守住手艺与劳动者的尊严。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7711925276585774142",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 60
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7712123773465398334",
+      "standard_title": "席不欺人",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全111集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f22a275e8b69e4f46514b3092525ae5d~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802038287&x-signature=PwKQ2VxgVZnCqR5y0Jc9obAjxJM%3D",
+      "intro": "乡厨罗大川在双槐庄做了一场寿宴主家按五十二桌买料，收席时却按六十桌的请帖索要八桌赔款，扣下他师父传的大勺。他转了三千二，备注写明缘由，又在三百多人的同行群里说了一句这庄的活我不接了，各位自己定。一句话，丢了他整个腊月的生意。他没吵也没闹，只把料单、留样、账本一张张收好，坐到了调解桌前，手里有底。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7712123773465398334",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 111
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7713207310490815513",
+      "standard_title": "吞纳龙气我随长公主共成长",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全196集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/5223f658fe8dddc35e5948a8f852e720~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802035725&x-signature=0VRsU8zJH%2FIYRejiCilApnsjVWk%3D",
+      "intro": "没想到，我成了长公主顾清寒的伴生玄兽，一条被皇帝下旨等她周岁就斩杀的八品小黑蛇！好在我绑定了祖龙进化系统，靠吞龙气觉醒了祖龙血脉，皇后杀不了我，后宫的龙气随我吸。可我不知道，襁褓里这个女婴是前世国破的绝代女帝重生。她要逆天改命，而我成了她最大的底牌。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7713207310490815513",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 196
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7714222775296068670",
+      "standard_title": "第七次回家",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全102集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/88709a875bda92269d24af101e13f1f2~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802035792&x-signature=l2YSFoUuEK31Xgnc%2FyxQynxGwF4%3D",
+      "intro": "姜随在废品站跟着养父长大，回到亲生家里时，几次被误会、被先入为主地指责。他没有争吵，也不咽下委屈，只按规矩留证据、找证人，把事情一件件查清。他专心读书比赛，善待身边的长辈和朋友。终于和生母慢慢走近，也回到熟悉的废品站，守着一碗热饭、一份平常心往前走。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7714222775296068670",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 102
       }
     }
   ]
