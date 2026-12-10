@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T00:11:44",
-  "total": 3724,
+  "updated_at": "2026-12-11T06:12:06",
+  "total": 3726,
   "items": [
     {
       "source": "hema",
@@ -97414,6 +97414,56 @@
       ],
       "raw": {
         "episodes": 85
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7712694395790707736",
+      "standard_title": "七零旧梦",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全256集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/bae435b41edc7824658f7228901b2d64~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802124712&x-signature=XfLH0gaz8QO2S9RlZ%2BxYa2rYreE%3D",
+      "intro": "周元铜穿进七零年代虐文，成了遗孤。想到原主被偏执男主沈砚纠缠、最终凄惨离世的结局，她果断决定远离他，改写命运。父亲遗物中一纸婚约，让她与未婚夫霍不吝重新取得联系。从书信相知到携手相伴，周元铜在他的支持下努力提笔写作，迎着时代浪潮闯出自己的天地，也收获了温暖安稳的人生。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7712694395790707736",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 256
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7714230885440031769",
+      "standard_title": "末世降临我的暗恋宣告终结",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全205集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/376616c4037202fe58172631b1fe84d2~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802124712&x-signature=drYc8xxssgEJvqWcMpWKeeMKsJ0%3D",
+      "intro": "末世第五年，姜未央在避难豪宅过着衣食无忧的躺平日子。破军战队副队长登门求助，最强精神系异能者陆仰彻底失控，唯有姜未央能够平复他狂暴的精神。姜未央带着好奇前往地下研究所，亲眼见到被重重器械禁锢的陆仰。当她伸手穿过小窗，失控的男人像幼兽一般依恋地蹭向她的手心。往后她一步步揭开过往，知晓这份羁绊源自少年时期一场被遗忘的相遇。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7714230885440031769",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 205
       }
     }
   ]
