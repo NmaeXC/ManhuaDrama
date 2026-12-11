@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T00:11:10",
-  "total": 3800,
+  "updated_at": "2026-12-12T06:12:15",
+  "total": 3801,
   "items": [
     {
       "source": "hema",
@@ -99390,6 +99390,34 @@
       ],
       "raw": {
         "episodes": 96
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7714196911301135384",
+      "standard_title": "带娃摆摊前夫找上门第五季",
+      "aliases": [
+        "带娃摆摊前夫找上门",
+        "带娃摆摊前夫找上门5"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全175集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/997d284e702f1401330b0f220a7ecb2e~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802211121&x-signature=QT2l%2BJUCsALKQkMKTY2%2BuQJeC9g%3D",
+      "intro": "身世风波过后，顾瑶在霍擎寒的守护下，逐渐走出旧日伤痛，与三个哥哥重拾亲情。萌宝曜曜化身全家开心果，一边与爸爸争宠，一边牵起亲人间的温暖羁绊。随着亲友陆续收获爱情，顾瑶与霍擎寒也迎来新生命，曜曜升级当哥哥。一家人从相伴旅行到新春团聚，在欢笑与陪伴中化解隔阂。最终，挚爱相守、儿女绕膝、亲友相随，共赴幸福圆满的新生活。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7714196911301135384",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 175
       }
     }
   ]
