@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T18:12:21",
-  "total": 3799,
+  "updated_at": "2026-12-12T00:11:10",
+  "total": 3800,
   "items": [
     {
       "source": "hema",
@@ -99365,6 +99365,31 @@
       ],
       "raw": {
         "episodes": 84
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7716821086284827672",
+      "standard_title": "双穿古今我在两界享福",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全96集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/31c37e22976450ea3bc5ca19958c3c1c~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802189452&x-signature=X80wxcW3U1HEVAIYM797qr%2FSe8Q%3D",
+      "intro": "家境普通的林天做梦也没想到，自己的血竟唤醒了门中沉睡千年的神龙。神龙赐他一道双界之门，从此人生有了新的可能。在古代，他结识了一位蒙冤落难的姑娘，用辣条、泡面这些新奇吃食打开局面，也因一场机缘得到赏识、被委以重任；在现代，他靠着两界之间的物产往来，一步步做起了自己的营生。双界之门一开，这个平凡青年在两个世界都找到了自己的位置，也慢慢懂得了什么才是真正值得珍惜的东西。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7716821086284827672",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 96
       }
     }
   ]
