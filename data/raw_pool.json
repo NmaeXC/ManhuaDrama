@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T00:11:23",
-  "total": 3937,
+  "updated_at": "2026-12-13T06:10:33",
+  "total": 3938,
   "items": [
     {
       "source": "hema",
@@ -103000,6 +103000,34 @@
       ],
       "raw": {
         "episodes": 70
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7714531318360443929",
+      "standard_title": "乡野农女拓业记第五季",
+      "aliases": [
+        "乡野农女拓业记",
+        "乡野农女拓业记5"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全90集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9c9a60ab9e4fd78a84f8f783f4520734~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802297419&x-signature=FMKGeBOwCGhzQpAAgAFxHhmXfNc%3D",
+      "intro": "一朝穿越，乔叶成了成亲当天被堂哥推下水溺死的倒霉村姑，刚睁眼就被污蔑成精怪，全村人要放火烧死她？她将计就计装神弄鬼，反倒成了全村供奉的活福星！反手送黑心堂哥见官，跟吸血娘家一刀两断，还捡了个俊美书生当相公，婆家渣爹后娘轮番作妖，想抢家产逼分家？乔叶分家不可能！全家极品全都留下当长工开农庄、建药庄、办作坊、搞养殖，产业越做越大，小相公更是一路科举高中，成了当朝最年轻的首辅，夫妻联手虐渣搞事业。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7714531318360443929",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 90
       }
     }
   ]
