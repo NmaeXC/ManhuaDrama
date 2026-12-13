@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T18:12:05",
-  "total": 4036,
+  "updated_at": "2026-12-14T00:10:40",
+  "total": 4052,
   "items": [
     {
       "source": "hema",
@@ -105607,6 +105607,427 @@
       ],
       "raw": {
         "episodes": 198
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7596735098066570264",
+      "standard_title": "转正后我嫁老板一胎三崽",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全62集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/db4abd3afbb89cbd8c53e8efcb41b489~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802362219&x-signature=dV1cOI5aShlr9R1G2IdX3kZXwKw%3D",
+      "intro": "林溪出身农村，母亲患有阿尔兹海默症，记性日渐不好，林溪品学兼优，考上了全国顶尖大学的金融专业，希望给母亲更好的生活，可却被现实打败，在职场因为没有背景而备受打压，转正困难，眼看母亲就要忘记自己，在她焦头烂额之际，意外遇见霍知珩与其发生关系，开始在公司躲避霍知珩，可却与他的纠缠越来越深，在得知林溪怀孕两个月后，霍知珩将其带回家里开始宠妻模式。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7596735098066570264",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 62
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7678543655375752217",
+      "standard_title": "国降异界第二季",
+      "aliases": [
+        "国降异界",
+        "国降异界2"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全150集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/b16431a675e8b41496eff53bba396c6d~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802362219&x-signature=PVOwKIZCr1uxcYeKBcbGhNe11ZM%3D",
+      "intro": "林默在末日降临时，意外获得跨越现实与异世界泰拉大陆的能力。在先后接触了各方势力后，他决定推动与精灵族和神圣人族结盟，并率领两万五千名人入驻泰拉大陆，帮助他们抵御魔族的入侵，以完成和精灵族的约定，想要用他们的世界树挽救濒死的蓝星！",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7678543655375752217",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 150
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7689305128502840344",
+      "standard_title": "三宝驾到爹地退散",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全140集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/723af073e55d2fbc51f9840966b4a1f9~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802361934&x-signature=Zs2QQ0FJGiPPk00EIdtOsIElOds%3D",
+      "intro": "夏南枝因丈夫陆隽深偏护初恋、缺席母亲葬礼而心寒，签下离婚协议远走国外，独自生下三胞胎。五年后，她化名南栀成为顶级拍卖师，却与陆隽深意外重逢。为守住孩子，她竭力隐瞒身世，三宝也联手护妈，与“坏爹地”斗智斗勇。随着身份疑云和旧日误会逐渐揭开，初恋许若晴屡次设局，甚至绑架女儿穗穗。夏南枝奋力寻女，一场亲情守护与豪门纠葛就此升级。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7689305128502840344",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 140
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7689435009400196120",
+      "standard_title": "科研大佬她不伺候了之拒做傅太太第一季",
+      "aliases": [
+        "科研大佬她不伺候了之拒做傅太太",
+        "科研大佬她不伺候了之拒做傅太太1"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全108集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9c9f72f69e9e4bf711ab43ba9eae18cc~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802362221&x-signature=VU0GJaVMCfNTCYMzUm%2F%2FTnwxTbM%3D",
+      "intro": "沈南初爱了傅庭深五年，为了他放弃自己的事业与天赋，甘愿留在傅氏做一个不起眼的助理。可一场车祸彻底看清了这个男人的冷漠。面对傅庭深的误解、羞辱，以及苏语凝一次次的介入，她终于决定放下这段婚姻，重新拾起被自己丢弃的人生。辞职、离婚、重返科研领域，她一步步找回曾经耀眼的自己。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7689435009400196120",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 108
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7692326379383163928",
+      "standard_title": "极品四公子第三季",
+      "aliases": [
+        "极品四公子",
+        "极品四公子3"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全166集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e584b5e564fbb0c2ffa0d14bf6c54076~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802362222&x-signature=BBLy32JJ0XAG2pGTYpD9V3JeKq4%3D",
+      "intro": "宁宸与父亲联手扳倒左相，揭开其谋害亲母、通敌卖国的重重罪行。左相假死潜逃后，北宁使团又步步挑衅，宁宸以智破局。与此同时，京城出现操控朝臣的剧毒“醉魂丹”，雨蝶也惨遭刺杀。随着宁宸深入追查，皇后死士、太子旧案与福王府接连浮出水面，一场席卷朝堂与皇权的惊天阴谋彻底爆发。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7692326379383163928",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 166
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7701596539558317081",
+      "standard_title": "重生八零我不做全家的垫脚石第四季",
+      "aliases": [
+        "重生八零我不做全家的垫脚石",
+        "重生八零我不做全家的垫脚石4"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全100集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/0ea233b05bf6e9e3fb798384be17a7ad~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802362222&x-signature=H%2F24isHKYMH863oJI6r5hzk77TI%3D",
+      "intro": "面对强权刁难与极品亲朋，李奇铁血掀桌，雷霆手段废掉涉黑恶少白浮生，被聘为大厂专案组顾问，代号国士。当桓甸突发大地震，他逆行奔赴炼狱一线，不仅徒手刨砖救出数百人，更豪掷数十辆重卡死堵悬崖截洪峰，在滔天浩劫中以凡人之躯逆天改命！",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7701596539558317081",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 100
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7704974192248114238",
+      "standard_title": "重生90护好妻女赶海兴家",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全169集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/71d86bd8f0eddeeb8572d10470a6ebfe~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802362223&x-signature=fUzcd9SKr4%2BCmGa7wO7T1U%2B3AZg%3D",
+      "intro": "陈大海前世愚孝半生，被原生家庭榨干家底，眼睁睁看着患病女儿离世，自己也车祸殒命，一睁眼竟重生回到1991年妻子怀孕六月时。他绑定赶海大富豪系统，凭精准指引捕获极品海货赚得第一桶金，硬气断绝吸血家人的索取，全力守护妻女，还拉着兄弟、岳家共谋出路。就在他攒钱筹备买船出海时，眼红的弟弟正暗中布局，一场针对他的风波悄然逼近。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7704974192248114238",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 169
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7709412882290576409",
+      "standard_title": "玄黄极道从坠崖开始逆袭第二季",
+      "aliases": [
+        "玄黄极道从坠崖开始逆袭",
+        "玄黄极道从坠崖开始逆袭2"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全129集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/63367d076262a573ba4963df0c5e2a73~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802362224&x-signature=B0b1Zv08GQpxGjt56At1sdf6Cc4%3D",
+      "intro": "全学院都笑叶昊是废物，最后一个选拔名额他不敢来，连未婚妻白凝雪都当众嘲讽。韩倚天却押上全部身家赌他赢。就在白凝雪要下台时，一杆黑枪破空钉在战台——叶昊从完美通关的天玄塔踏光而来！可刚逆袭打脸，他又得知青梅青梧姐被强行带走，成了天炎圣子傲红尘的修炼筹码。这一战，他不仅要赢回尊严，更要杀入焚火葬地抢回青梧！",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7709412882290576409",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 129
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7711569495956933694",
+      "standard_title": "别惹我闺女我的妈妈掀翻豪门",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全79集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/620279ac7a0af96b78c47c3b49045618~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802362224&x-signature=HXllDEv%2BI%2Fb9VBpD9UVjEKgTEWM%3D",
+      "intro": "四十五岁叶家继承人叶疏桐出国两年归来，目睹女儿霍念棠在自己创办的叶棠集团遭丈夫霍舒诚的私生子霍寻等人霸凌伤害。丈夫早已出轨孟娆，还将叶家信物交予对方。叶疏桐压下悲愤隐瞒身份布局复仇，步步收回叶家给到霍家的一切。孟娆嚣张作恶，霍舒诚利益至上不择手段，教唆绑架、投毒，失手杀死孟娆。霍念棠走出心理创伤勇敢出面指认。最终霍舒诚被判死刑，霍寻获无期徒刑，一众加害者受到法律制裁，母女二人迎来解脱。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7711569495956933694",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 79
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7711676423378832446",
+      "standard_title": "双宝归巢暖透乐坛",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全70集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e9a3aac4a8240427131cfc4bad0f1ab7~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802361628&x-signature=%2BwS%2BkcQvrGqoEvvKoWu7xzMAWWE%3D",
+      "intro": "双胞胎姐妹和爸爸团聚，软萌的小家伙们仿佛自带好运，常常给身边的音乐人带来珍贵的创作灵感。她们的妈妈潜心沉淀多年，是在国际上备受认可的实力歌手。天真可爱的姐妹俩收获了很多善意与喜爱，身边的朋友们都被她们治愈，十分羡慕这份温暖，也格外喜欢这一对暖心小宝贝",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7711676423378832446",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 70
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7713438519095479320",
+      "standard_title": "流放在即王妃自带空间",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全181集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6bb1b3785d19ced3874053b4c804c17d~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802362226&x-signature=evRr4f1JmkB3b4whi29nbeEPPAY%3D",
+      "intro": "修真界符阵宗师南穗穗渡劫失败，成临安侯府的痴傻庶女，被迫替嫁给双腿残疾、命不久矣的宁王冲喜。新婚夜，夫君拔剑相向，她装傻卖萌，轻松化解危机。谁知掐指一算，十日后王府竟要被抄家流放！南穗穗反手搬空侯府、丞相府，连皇帝的国库都不放过！流放路上，别人忍饥挨饿，她挺着孕肚吃香喝辣，斗极品、战天灾，带着夫君一起掀翻昏君的江山！",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7713438519095479320",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 181
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7714990861842385945",
+      "standard_title": "我嫁给了三年前救下的人",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全64集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6b733c1a304f2360cee64c9bebbe68e7~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802362226&x-signature=elRxn9guhTIkW00Yjh43eDK45HI%3D",
+      "intro": "一九八六年春，孟玉蓉在婚礼上遭遇变故，却意外遇见三年前被她救下的养蜂人殷志恒。殷志恒认出恩人，给她尊重与信任，两人从陌生到相知，携手经营蜂场。孟玉蓉重拾母亲传授的梳头手艺，在县城开起门脸，靠勤学苦练与诚信赢得口碑，并在比赛中夺得头名。面对误会，夫妻以善意化解隔阂，也帮着家人重归于好。槐花再开时，铺子挂起母亲的字号，新生命将至，善良的人终于收获踏实安稳与幸福。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7714990861842385945",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 64
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7716127445346176025",
+      "standard_title": "我的蓝鲸惊动全星际",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全158集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/4d10a7fc04dec6983f64a0eca76885af~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802362227&x-signature=nyUS6sytUElcnn7nRXnRL%2FK8Dyo%3D",
+      "intro": "为逃离冰河末日，容夏躺进星际方舟的休眠舱，一睁眼却在五百年后的流放星域垃圾站。这个时代女性极其稀少，她一通求救电话就让救援中心拉响一级警报。被时野等人救下后，她觉醒精神力，成为人类史上第十九位S级治疗师，国宴认证时召出百丈深海蓝鲸，全场惊呼“这是SSS级吧”。南亚帝国举国守护，各国争相邀约，她却只想好好生活；她治愈伤员、守护帝国，在时野的陪伴下一步步站上星际之巅。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7716127445346176025",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 158
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7716956350718168088",
+      "standard_title": "大明大秦千古第一直臣第一季",
+      "aliases": [
+        "大明大秦千古第一直臣",
+        "大明大秦千古第一直臣1"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全629集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/953b23204e532e11ccaca550ebc37c9a~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802362227&x-signature=NcLqRmnFCgZXPJ4M%2B%2BADNF4lOXU%3D",
+      "intro": "外卖员元林意外获得进谏系统，穿梭大明与大秦两朝，直面洪武大帝与始皇帝。他以御史之身针砭时弊，以风骨谏言匡扶朝纲，为民请命，弥补千古遗憾。纵前路艰险而不悔，虽重任在肩而不辞。且看一代直臣，如何辅佐两朝帝王，改写青史格局！",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7716956350718168088",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 629
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7717010688517868568",
+      "standard_title": "我竟成为大家的白月光第四季",
+      "aliases": [
+        "我竟成为大家的白月光",
+        "我竟成为大家的白月光4"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全141集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/2d2bf1d2ccb34eb0c5491e1d3a6be044~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802362228&x-signature=K8N35TMw%2BVZ8RBKUinSOaiot02M%3D",
+      "intro": "完结篇，这一季，俞景容真的把季莹莹娶回了家。海上孤岛的盛大婚礼，他总算牵着她的手，走完了那条红毯。可进度明明已经顶到头，系统却告诉她；想真正活命，还得诞下这一任的气运子。就在下一代气运子落地的那一刻，产房外传来俞景容一声嘶吼；“保大！”可另一个平行世界里，给季莹莹当靠山的，竟是他？两个互不相干的世界，两条各自圆满的命运线！会发生怎样的故事？",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7717010688517868568",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 141
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7717137856119966782",
+      "standard_title": "烬九州第四十一期",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全133集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/051bbd5f83b794c10dabf7db06c1622d~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802361559&x-signature=nRET%2B4mWQ6ZEoKW%2FsN8OYcPmmwY%3D",
+      "intro": "萧尘是沉稳有担当的青年，他前往群山深处化解隔阂，当地有群精通草木药理守护者，世代以医术护寨，却被旁门左道排挤，隐居深山，他没有恃强硬闯，而是以礼相待，错了坦然认错，赢得信任，他与大家立下平等约定，尊重风俗与自治，平息纷争后互通往来与和睦相处，旁门左道作祟，他与守护者齐心协力，凭智慧勇气化解危难，让正道光亮照进土地。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7717137856119966782",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 133
       }
     }
   ]
