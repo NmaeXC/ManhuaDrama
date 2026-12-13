@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T00:10:40",
-  "total": 4052,
+  "updated_at": "2026-12-14T06:10:24",
+  "total": 4054,
   "items": [
     {
       "source": "hema",
@@ -106028,6 +106028,61 @@
       ],
       "raw": {
         "episodes": 133
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7716929434090998809",
+      "standard_title": "余烬初火我登顶至高第五季",
+      "aliases": [
+        "余烬初火我登顶至高",
+        "余烬初火我登顶至高5"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全206集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/cdda8da6c805965379b0c0e9304c7829~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802383810&x-signature=dITm90hhEIQo9IT90KZDefOfoDI%3D",
+      "intro": "全息游戏余烬开启全民测试，新人玩家涌入初火公会。会长林恩带队深入废弃版本区，追查一段正在扩散的异常数据，它自称本源，能让角色失控、剧情改写。异常核心接连现身，全服告急。凛冬骑士凯里尔斯态度摇摆，他既忌惮林恩手中被封禁的灰烬协议，又藏着与本源的私下交易。三大阵营同时入局，争的是世界底层权限。林恩一边稳住凯里尔斯这个变数，一边拆解权限协议，逼近那个被所有人隐瞒的真相，这个世界的规则，从第一天起就被改了",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7716929434090998809",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 206
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7717144511784176702",
+      "standard_title": "聚宝仙盆之杂灵根才是真BOSS第十八季",
+      "aliases": [
+        "聚宝仙盆之杂灵根才是真BOSS"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全200集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/1fe2e471bd6592c31d4c00f80de9e3dc~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802383810&x-signature=Gi8M4ecrO7v34Y9jOPZQ5a6sBPs%3D",
+      "intro": "杂灵根弟子贺平生，凭一只聚宝盆从凡尘修到神界，买神舟遭城主府“无现货”刁难，花双倍价购得船号，却被强占船位、当众挑衅。贺平生怒砸小船，擂台上以九阴神蝶吞尽对方神念。第七辅神随即隔离虚空索要神蝶，贺平生被迫交换混天果、九品木剑与传送符；不料老曹竟留下与神帝密谈，神蝶原样归还，神帝还亲手打通回贺家的空间通道。老曹究竟是谁？彭家报复已在路上，这场因果才刚开头。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7717144511784176702",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 200
       }
     }
   ]
