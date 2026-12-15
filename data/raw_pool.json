@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T18:10:42",
-  "total": 4190,
+  "updated_at": "2026-12-16T00:10:42",
+  "total": 4195,
   "items": [
     {
       "source": "hema",
@@ -109633,6 +109633,137 @@
       ],
       "raw": {
         "episodes": 122
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7710526666849651736",
+      "standard_title": "你的风光到此为止",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全70集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/85640187090e3c69b407d32cec3b9438~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802535029&x-signature=w%2FLSi5TYDCjrKJZaa8sOwYv1%2BIA%3D",
+      "intro": "程望舒隐忍三年，默默扶持丈夫贺谨川的事业，对外只称自己是拆迁获利的普通人。贺谨川却心系旧识梁初雪，挥霍她的资源，肆意索取。撞见对方的虚伪后，程望舒决心收回所有付出，果断提出分开。贺谨川浑然不知妻子就是集团掌舵人，借债铺张，妄想逼她妥协。随着真相层层揭开，一众图谋利益之人自食恶果，程望舒挣脱过往牵绊，开启属于自己的崭新人生。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7710526666849651736",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 70
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7713885542915525694",
+      "standard_title": "无限回档",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全334集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/b4a2a48cb9644cfbe4f64706e1bac706~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802535029&x-signature=J7xvAsk4JeQ23xm%2BsT1%2Fh45dcLQ%3D",
+      "intro": "异变突生，试炼副本开启，这是他们争取生存机会的严峻考验。一直不被看好的秦澜天赋评级低微，却意外解锁回溯能力，遭遇危机便可重新来过，不断磨砺成长。副本之中危机遍布、陷阱暗藏，他冷静思索、破解重重困局，还救下了实力出众的苏晓月。不甘平庸、奋勇向前，平凡之人亦可踏出独属于自己的道路！",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7713885542915525694",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 334
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7716564852042386456",
+      "standard_title": "钮祜禄老太闯荡八零第二季",
+      "aliases": [
+        "钮祜禄老太闯荡八零",
+        "钮祜禄老太闯荡八零2"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全100集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e534f671f1b53bae9326ce76271b9c23~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802535031&x-signature=wjyhEuiZcXa82sx4bB%2Bp%2BypR4xU%3D",
+      "intro": "操劳半生的赵玉芬不再无底线补贴儿女，与老伴立下规矩、划清家庭边界。大儿子和儿媳仍盯着她的积蓄与工作，处处盘算；女儿在婆家也面临无度的索取。赵玉芬不再替谁兜底，只把道理和底线摆在明面上。碰壁之后，有人学会担责，有人重新审视亲情里该有的分寸。一家人从撕扯走向各归其位，日子终于回到踏实过日子的正轨上。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7716564852042386456",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 100
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7717567828760464409",
+      "standard_title": "极品四公子第八季",
+      "aliases": [
+        "极品四公子",
+        "极品四公子8"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全140集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f9834e590592c276b05f8f40d71fa464~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802535032&x-signature=NMwMRD6Lipq6dcoL%2FxxuK9XKuAU%3D",
+      "intro": "新帝夺权，宁宸携家眷退居玄武城，谁料奸相弄权、强敌入侵，大玄风雨飘摇！他率宁安军重返沙场，奇袭陀罗、收复失地，一度黄袍加身，却将帝位交予九公主，以摄政王之身护国安民。阳州假死诱敌，边关踏雪夺粮，他凭奇谋扭转战局。然而，绝顶刺客潜伏身侧，三军帅印骤然失窃。明枪暗箭接踵而来，这万里山河，宁宸寸土不让！",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7717567828760464409",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 140
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7718002632823950361",
+      "standard_title": "守着面馆手握雄厚家业",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全63集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/77498af011f5a2bf106972760f065d78~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802535033&x-signature=n%2BrJGmaXL0xgINRBNS0XFHdlQd8%3D",
+      "intro": "面馆老板娘沈兰茵独自把儿子养大，婚房是她全款买的。亲家母吴淑芬以照顾女儿为名住进来，把她当保姆使唤，还塞进儿子林栋和一屋亲戚。儿子当众让她回厨房，她掀翻满桌酒菜，断掉水电物业和股份，搬去酒店——没人知道她是天盛集团老板。儿子被岳母闹到辞退后最终醒悟，宁可送外卖也要分期买下婚房，并靠着自己的努力过上了自己做主的生活。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7718002632823950361",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 63
       }
     }
   ]
