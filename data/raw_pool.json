@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T06:11:39",
-  "total": 4140,
+  "updated_at": "2026-12-15T12:11:47",
+  "total": 4163,
   "items": [
     {
       "source": "hema",
@@ -108332,6 +108332,605 @@
       ],
       "raw": {
         "episodes": 121
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7656365136638135358",
+      "standard_title": "与你盛夏岁岁安",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全80集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/8b594a37930a726fc6dfaf1dcfbbc24e~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802491886&x-signature=rpNb%2FONCHUigv6k8WoFLFItDo%2B0%3D",
+      "intro": "为母治病，苏可歆被迫闪婚轮椅老板顾迟，本是契约婚姻，却意外撞破丈夫就是自己采访的商业成功人士。初恋顾以寒摇身一变成她侄子，当众发难、旧照诬陷步步紧逼。顾迟表面冷漠实则深情护妻，暗中为她洗清冤屈，假夫妻渐成真爱，就在两人敞开心扉时，已故白月光突然来电。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7656365136638135358",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 80
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7689008261390928958",
+      "standard_title": "国降异界第四季",
+      "aliases": [
+        "国降异界",
+        "国降异界4"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全200集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9f73b3a2c6f1d41920cebd559f080291~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802491886&x-signature=Cyq7RMT0aH9FzJ7rElUH2PrL6Lo%3D",
+      "intro": "蓝星与异世界泰拉被永久星门连通后，林默率大夏远征军在海岸建立封地，也让现代工业与泰拉诸族的力量开始并肩作战。海岸告急时，他先靠火力体系守住滩头，再驾驶盘古机甲与盟友斩杀七阶海魔维克兹。随后，大夏从魔族遗骨中提炼出能量与矿产，舰队跨界支援各族，五座永久传送门相继贯通。如今悬晶交易开启，空天蓝图骤然加速，魔神亲征却已在路上，大夏能否抢得先机？",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7689008261390928958",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 200
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7703497584207219736",
+      "standard_title": "穿大棉袄回乡全村人都看愣了",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全139集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ad6e04efe922b74618c3efbb701ff012~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802491888&x-signature=n8KdbDSqFrFUZPZqa41obIwiHBY%3D",
+      "intro": "华东集团掌舵人韩振东隐瞒身份，一身朴素棉袄回乡探亲，满心期盼阖家团聚。回到弟弟韩振海家中，却因穿着土气、拎乡土特产，遭到弟媳苏曼丽轻视，被安置住进杂货间。后续华东五千万供应链项目开启，马志强出于旧怨设局构陷韩振海，制造伪证掀起商业风波。韩振东暗中观察，不搞特权偏袒，静待弟弟自我成长，层层撕开对手阴谋风波落定，众人破除以衣着财富评判人的偏见，一家人读懂亲情珍贵，韩振东开起平民小馆，收获烟火圆满的结局",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7703497584207219736",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 139
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7705031989723679769",
+      "standard_title": "院长大人我们和你同心同行第四季",
+      "aliases": [
+        "院长大人我们和你同心同行",
+        "院长大人我们和你同心同行4"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全121集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9e6c4ac8ab01f387a0b36e2e80415c60~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802491888&x-signature=psfWV%2FdbclXXIGoKgVnfNuDw2Ag%3D",
+      "intro": "星际战争骤起，伊桑身受重伤、命悬一线。为了救回伊桑，艾莉丝踏上辅佐上官绾竞选星际联盟主席的道路，一边结识新伙伴，一边闹出不少令人啼笑皆非的故事。与此同时，伽蓝的精神体出现异变，利亚姆也意外开启了自己的成长之路。而张三的药物研发成功，却因消息泄露，引来一场新的危机。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7705031989723679769",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 121
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7710921809712909374",
+      "standard_title": "五岁小师妹下山师兄师姐排着队宠",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全125集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/31cd83728138c1ddbd32b063d63b90db~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802491889&x-signature=KPSzSh68J5Msii%2FtNN3WHrEPknk%3D",
+      "intro": "五岁女孩安安从小在山里跟着师父生活，为人善良、性格单纯，平时帮着做些农活，也认识不少山间草药。师父让她下山，到江城去看望多年未见的师兄师姐。刚到城市，安安闹出不少天真可爱的误会。她凭着一张旧合照和随身信物，慢慢和师门长辈相认。师兄师姐从起初的疑惑打量，到后来真心接纳、悉心照顾安安。安安用孩子的真诚和认识草药的本事，帮大家一起解决了药厂遇到的难题。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7710921809712909374",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 125
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7712710030813842456",
+      "standard_title": "一身硬本领护得小女周全",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全77集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/00243cce55badb75f0487fac9434f919~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802491889&x-signature=V1mnv1vAt5gvdo4ndup1r9lQfhI%3D",
+      "intro": "凌骁为给病重的妹妹凑医药费，到城东一户人家做住家护院。雇主唐瑶性子冷，样样都嫌他粗手粗脚。凌骁没多辩解，直到某天看见她身边那个叫念念的小女孩，才认出来：两年前火车上那位让他一直记着的女子，就是她。此后他屡屡出手，何九爷看中他那份担当，要把手里的事和女儿一并托付给他，他没应。最后他单枪匹马把念念带了回来，安安稳稳把这家人守住。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7712710030813842456",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 77
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7712961846508031038",
+      "standard_title": "春深不语遇晚而安",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全138集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/2b937b2f905ba854c7bbf918f58bc8ac~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802491891&x-signature=DV%2FeW56aANG%2BTWtX3i%2B5uKxhIvs%3D",
+      "intro": "二十一年，她没被温柔对待过。她学会了不哭不求不低头。一场车祸，她救下一位陌生母亲，也遇见了那位车主，周教授。他温和克制，把她从没人撑腰的日子带出来，给她一间屋，一顿热饭，也给她一句别怕的底气。她不要被拯救，她要站着与他并肩。后来，她成了他的妻子，也成了自己的靠山。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7712961846508031038",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 138
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7713808435304746008",
+      "standard_title": "安然的小饭馆",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全82集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/b043fb1d04fc0138d8fc3094d6a6f4c7~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802491891&x-signature=0PfGJPmE%2FdI3Wg9UiV6bZC7LBjc%3D",
+      "intro": "许安然靠手艺撑起饭馆，却被男友周启明克扣分红，拿钱讨好前任。她果断分手，遵照奶奶遗愿去见婚约对象陆衡，不料对方装穷试探。她重新租铺开店，带他挣钱，两人渐生情愫。前男友回头求和遭拒。陆衡身份曝光后，她拒绝轻易原谅，直到他坦诚认错，才答应与他从零开始。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7713808435304746008",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 82
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7713853111047031833",
+      "standard_title": "代号战狼之王者归来",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全103集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/61e1f366d1de4994d15755cdbfba759f~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802491892&x-signature=JOrrvdrlQjbPJ9vRWn0shXrZT0M%3D",
+      "intro": "五年前，萧战遭人陷害入狱，母亲含恨离世。五年后，他以北境狼王之姿归来，意外得知苏沐秋为自己生下女儿苏小萌。为守护妻女，他强势踏入苏家与豪门纷争，一步步追查当年真相。随着女儿失踪、神秘高手黑鹰现身，城南三大家族齐聚永安陵，一场旧怨清算即将爆发！本漫剧改编自番茄小说《代号，战狼》，作者《方寸山》",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7713853111047031833",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 103
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7714402125429607486",
+      "standard_title": "末世我获得了大乘修士的传承",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全147集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ebd38f2845f800bc6c8566da4f143e85~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802490987&x-signature=1fDoq5PSZCacwew9gEMeZkS8UkE%3D",
+      "intro": "末世前十日，张凡带着上一世的记忆醒来。家传旧戒中，一缕修行者残魂夺舍失败，留下一部《太衍吞灵诀》与可纳半城的空间。他提前搬空超市冷库，炼出灵液，一日一层地从炼气直入筑基，御剑而行。喧嚣散尽，秩序重排，他始终与人保持一步之遥。危难降临，他一剑退敌、护住一方；父母车祸的真相，却牵出一个隐世已久的古老家族。他既要活下去，也要查清那场事故背后的每一个名字。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7714402125429607486",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 147
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7714642369810795582",
+      "standard_title": "山野拾光",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全174集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e03e2461f62b6c14ec18707f33021731~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802491894&x-signature=Wkxy8%2FgTQmvaR%2Bd5vERKImPxues%3D",
+      "intro": "十八岁的宋芸有着一段错位身世，出生时被抱错了。丁家上门商议解除婚约，她没有纠缠，痛快应允，抢先拿回桌上那只旧手表。手表里藏着特殊能力，她还没来得及摸清这份机缘，就听见了那个让她心头一震的熟悉名字，然后心猛猛一颤。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7714642369810795582",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 174
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7714943258811436056",
+      "standard_title": "一分一分我把日子走亮了",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全98集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ab77638ac8cba81974921b6a849f8a15~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802491894&x-signature=lL68tg5yjA4sb0TeCDV%2Bd1GJMkE%3D",
+      "intro": "十八岁的林知夏以687分考入A大。她办好助学贷款，拖着旧行李箱，坐了二十一个小时的硬座去报到。大学里，她在老师和室友的支持下，一边勤工助学，一边钻研数学，在建模竞赛和科研实践中找到了自己的方向。多年后，那个在绿皮火车上翻开高数课本的女孩，凭扎实的专业能力成长为金融风控总监，也靠自己一步步过上了想要的生活。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7714943258811436056",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 98
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7714988450230832152",
+      "standard_title": "逃荒不慌后娘带崽一路吃香喝辣",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全103集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/fd7d00cd78bdd53d92a72bc6df3e19e4~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802491895&x-signature=eTNhALzVHtUj%2FCEv3lEcPNCWMsU%3D",
+      "intro": "现代医武双修的宋婉清意外穿越，成了涝灾中打算弃子私奔的恶毒后娘。面对天灾绝境，她幡然醒悟，带着三个年幼的孩子踏上逃荒之路。途中她与善良乡邻张伯结伴，收留知恩图报的孤儿石头，凭借医术与生存智慧采草药、寻食材、猎野味，化解重重危机，还意外收获储备物资。她从最初只求自保，到逐渐扛起责任，带领众人互帮互助、顽强求生，在乱世天灾中为老幼撑起一片生机。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7714988450230832152",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 103
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7715050347357555736",
+      "standard_title": "再回首我已不在原地",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全121集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/df393032771a1a02779ab8073cede0b5~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802491896&x-signature=UdMQnALYCrKRaYHKwwODZzwAAJI%3D",
+      "intro": "秦家继承人秦川隐瞒身份，甘当三年家庭主夫，暗中助妻子白薇薇创建百亿集团，却在结婚纪念日遭嫌弃离婚。恢复身份后，他不再低调，并与白微微的死对头苏婉晴产生纠葛。失去秦川支持的白薇薇事业崩塌、家族落魄，终于认清真相并悔恨求复合，却为时已晚。最终，秦川以黑水财团CEO身份重回巅峰，开启全新人生。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7715050347357555736",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 121
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7715860098614037529",
+      "standard_title": "皎皎明月照君心",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全68集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/482511c1a8115a350fa2e0b9c6e56602~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802491897&x-signature=cdRObZjq1Vva%2FEWdUioq2rjdme0%3D",
+      "intro": "沈皎月因长姐沈明月的安排入宫，困于深宫七年，与未婚夫姜岸分离。姜岸交出兵权仍被逐出京华，后来边关生变，两人天各一方；沈皎月等来的，是帝王魏征的一封信和一场不由她选择的安排。魏征登门沈府这日，沈皎月没有向姐姐说明魏征的太子身份，只表明自己愿远赴边关，嫁给等她十年的姜岸。魏征一路相拦，许她侧妃之位，沈皎月仍坚持自己的选择。此番，她能否守住心中所愿？",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7715860098614037529",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 68
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7716869396286688281",
+      "standard_title": "曝光神话班级第八季",
+      "aliases": [
+        "曝光神话班级",
+        "曝光神话班级8"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全134集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/eb4f852c89c649bd1a22bfecd29032a8~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802491898&x-signature=fyVaRYgGwK5CJjKk40VZfJyMrWU%3D",
+      "intro": "北境风雪之中，叶楚昊悉心点拨九班同窗磨砺技艺，并带领一批新人踏入试炼塔开启历练。随着尘封往事缓缓回放，昔日守护者在漫长岁月里默默护住一方安宁的执着一一重现，林听深藏不露的真正身份也悄然浮出水面。他在温情中抚平前人心结，与同伴并肩前行，关于守护与成长的新章正徐徐展开。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7716869396286688281",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 134
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7717285223301385240",
+      "standard_title": "穿书七零从勇闯食品厂开始2",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全194集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f55471670fccd7195336a4a1d4435fae~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802491899&x-signature=K4vnvE0DL4%2BTQn2XAdz41ZvKJ8M%3D",
+      "intro": "宁棠当上了新车间负责人，半年考察期，行政定级20级，月工资五十三块。降耗小组的人怕她当了主任就不管小组了，她一句“我会一直是你们组长”让大家定了心。第二批果酱比第一批卖得还快，市副食公司一张单子要三天交一千二百瓶，四种口味。宁棠感冒了，鼻塞嗓子哑，系统只给得出一盒感冒药，“系统不是许愿池”。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7717285223301385240",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 194
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7717355688812366872",
+      "standard_title": "晨光照归航",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全60集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6281f800584e5e4db0c1d3eff6dc86ea~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802491899&x-signature=k%2Fao4gPJjHoBvAYdfLZK2dpIJxM%3D",
+      "intro": "青石岛船主陈海生三年来开船送妻子林秀娟上班，并顺路捎带岛上乡亲，仅象征性分摊油费。新邻居吴丽华夫妻先以免费为名拉走乘客并趁机高价收费，又因客源流失暗中损坏陈海生的客船。面对突发险情，陈海生冷静将乘客安全送回岸边，并借助监控录像查明真相，使涉事者承担了应有责任。最终，陈海生凭借过硬技术与担当受聘成为恒盛厂免费通勤船船长，继续护送乡亲平安出行。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7717355688812366872",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 60
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7717596009785740313",
+      "standard_title": "纸杂店里来了个首席诡异第三季",
+      "aliases": [
+        "纸杂店里来了个首席诡异",
+        "纸杂店里来了个首席诡异3"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全113集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f005957f2bb7a4fed8d254b2d89111a3~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802491901&x-signature=gvl5kplxtegN%2BoDFA%2FqMQoBcj0Y%3D",
+      "intro": "苏墨继承了家传的老手艺铺，本想安安稳稳做个手艺人。开张不久，一位位心事重重的主顾陆续找上门，守着旧水库的老人、老宅里迟迟不肯搬走的住户、在医院牵挂未了的故人。旁人躲着这些说不清的旧事，他却凭着一手老手艺和耐心，一件件梳理、一桩桩了却，把压在人心上的疙瘩慢慢解开。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7717596009785740313",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 113
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7717629269005847576",
+      "standard_title": "寻妻路上哪来桃花第二季",
+      "aliases": [
+        "寻妻路上哪来桃花",
+        "寻妻路上哪来桃花2"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全149集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7c7115da475092f49e5c874de10c6c8d~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802491901&x-signature=tBGeoiqg4Qp9heHVXeymkLRBysY%3D",
+      "intro": "女孩误入陌生的天地，成为书中命运坎坷的女主，避开原本既定的遗憾走向，遇见外表清冷，满心都牵挂着她的夫君，二人远离外界纷扰，静心经营烟火日常，她心思灵巧，可以做出各样精巧物件，夫君温柔体贴，时时将她放在心上，两人互相体谅，彼此珍惜，在细碎温暖的朝夕里相伴相守，用心经营属于他们的小家，一同奔赴安稳美好的往后时光。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7717629269005847576",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 149
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7717632346173754393",
+      "standard_title": "萌崽驾到贵妃的幸福养崽记第二季",
+      "aliases": [
+        "萌崽驾到贵妃的幸福养崽记",
+        "萌崽驾到贵妃的幸福养崽记2"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全149集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/acf420e3965094381b3e25dd4a48f561~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802491902&x-signature=LMf4wLFTRHNSXJHSJuVkFZftghU%3D",
+      "intro": "贵妃婉宁重来一回，决定放下旧日执念，安心过自己的小日子。谁知一觉醒来，床边竟多了个小皇子！做点心、制玩具、建游乐园，她把清和宫变成孩子们的欢乐天地。懂事的太子学会表达心愿，活泼的萌崽结伴成长，连皇上也忍不住来凑热闹。说好只想清闲度日，怎么养着养着，就被一群小可爱包围了？在笑闹与陪伴中，她也渐渐找到了属于自己的幸福。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7717632346173754393",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 149
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7717654103278504985",
+      "standard_title": "冷却时代我的工厂联接绝对零度第四季",
+      "aliases": [
+        "冷却时代我的工厂联接绝对零度",
+        "冷却时代我的工厂联接绝对零度4"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全112集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/56a3dc56667eda964dfc2a03e652b37d~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802491903&x-signature=qldWCgp48Emja4SFVKSGFiRr2uQ%3D",
+      "intro": "周开飞凭借自研硬核材料创办开飞金属，联合各方资本盘活困境国企长丰机械，成立跃动新工品牌。团队以公开测试直面海外巨头，应对网络舆论风波，在产能、供应链与多方博弈中攻坚克难，一众创业者、资本从业者脚踏实地，奋力开拓国产高端制造的发展新路。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7717654103278504985",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 112
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7717682679008742424",
+      "standard_title": "公路求生榜一第四季",
+      "aliases": [
+        "公路求生榜一",
+        "公路求生榜一4"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全191集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/0104dcebb96f21b4ad5ab3596d70c9c1~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802489607&x-signature=jK%2FgBtCVB1BkXTGhGM3HvwDX4pI%3D",
+      "intro": "独孤求败意外收到龙族少主的订婚请帖后，又接下保释狸猫的任务，闯入死亡率惊人的S级副本活体夜市，灵体怪的追杀，身份反转，多变规则接踵而至，就在所有人绝望之迹，s级副本的超强boss睁开眼睛，俯瞰着整个副本，一百多年了，让我看看，是谁来保释我了。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7717682679008742424",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 191
       }
     }
   ]
