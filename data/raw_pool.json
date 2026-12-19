@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T00:12:33",
-  "total": 4768,
+  "updated_at": "2026-12-20T06:11:11",
+  "total": 4777,
   "items": [
     {
       "source": "hema",
@@ -124697,6 +124697,245 @@
       ],
       "raw": {
         "episodes": 181
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7719410802465180734",
+      "standard_title": "末世星主一切从零开始第七季",
+      "aliases": [
+        "末世星主一切从零开始",
+        "末世星主一切从零开始7"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全146集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d3d1b405ff6f252d16cb0f453cc668c8~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802902253&x-signature=ZU8K2k3%2B6kjdE8McW3yk5TcH9tA%3D",
+      "intro": "陈平渊历经二十年末世挣扎，在绝境落幕，意外重回灾变降临前夕。洞悉未来走向的他，提前筹备物资，打造安全堡垒。当异界裂隙降临，异兽横行，星源进化开启。他以孤狼姿态闯荡蓝星、奔赴浩瀚万族宇宙，一路磨砺变强，跨越重重险境，向着宇宙之主的巅峰奋力前行。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7719410802465180734",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 146
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7719417890771831870",
+      "standard_title": "当家娘子靠美食撑起全家第六季",
+      "aliases": [
+        "当家娘子靠美食撑起全家",
+        "当家娘子靠美食撑起全家6"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全122集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e1dd1e81ed73a7d280cb6fb7aa56b3e4~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802902253&x-signature=80P292lM9fl5mY%2FC1%2F2kmUo%2BKAI%3D",
+      "intro": "苏念的美食事业蒸蒸日上，客似云来·御品糕饼盛大开张，连推关东煮、香煎猪排乌龙面、八色寿司与香芋椰香西米露等新味，门庭若市。她以创新经营与真诚待客赢得同行敬重、贵客倾心，并扶持高小凤等村中女子凭双手自立成才。丈夫盛铭苦读夺魁、金榜题名，全村同贺。苏念心怀乡邻，谋划连锁食驿，把一门手艺做成带动全村共同致富的事业，善良坚韧，前路越走越亮堂。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7719417890771831870",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 122
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7719429073771973657",
+      "standard_title": "别惹这个外卖员他活了一万年第十一季",
+      "aliases": [
+        "别惹这个外卖员他活了一万年"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全215集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/2ad7d116f63784b3efa53754f6afb724~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802902254&x-signature=0C6NhVNSlPENKzgbc4MkUxJJKQY%3D",
+      "intro": "云阳，曾站在渡劫境巅峰，却因天地浩劫、灵气枯竭跌至炼气境。为寻找修为与飞升契机，他化身外卖员进入都市红尘。一次霍家寻人，让他与霍思云因百年遗愿结缘。面对轻视、地下势力和武道强敌，云阳凭绝世医术与过人的胆识横扫危局，并追寻无法飞升的真相。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7719429073771973657",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 215
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7719454245128244286",
+      "standard_title": "兴安岭猎人传我带全家喝酒吃肉第五季",
+      "aliases": [
+        "兴安岭猎人传我带全家喝酒吃肉",
+        "兴安岭猎人传我带全家喝酒吃肉5"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全198集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9b4aea7164a2c852ebc880806b0ad248~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802902254&x-signature=wB4742GklsZcQrw1NZvw0uxoyMk%3D",
+      "intro": "马虎前半生过得不如意，心中满是遗憾。一场意外，他重回1986年的大青山林场，亲人都还在身边。这一世，他拥有了和山林生灵相伴的机缘，带着机敏的黄狗、小鹿与幼兽一同在林间活动。他熟悉山林，用心采集山货、勤劳谋生，用心弥补过往的遗憾，好好守护家人，靠着踏实肯干，把一家人的日子过得温暖富足。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7719454245128244286",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 198
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7719488775948094526",
+      "standard_title": "山野杏林助乡兴家乡",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全100集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7257c384aa2af74bce7f944e1996034c~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802902255&x-signature=jtBDS%2BfUCLavYJpi%2BNbSZDw6Wmk%3D",
+      "intro": "绿水村青年赵八两意外落水，获得上古百草传承，掌握识药、疗愈、滋养草木的本领。曾经不被看好的乡村小伙，决心扎根乡土建设家乡。大旱来临，他购置抽水机，帮助全村抗旱保庄稼。他发掘山里的药材资源，联系正规药商，带动村民集体采药增收，按劳结算工钱，让乡亲们实实在在赚到。他心怀建设乡村的理想，把修村路、新建乡村小学作为自己的奋斗目标。路上遇到危难，他凭借草药知识挺身而出救人，赢得大家认可。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7719488775948094526",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 100
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7719818890854812696",
+      "standard_title": "猛龙过江男儿当自强",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全85集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f0ec6f76e95cb9caf7e7802415696f25~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802902256&x-signature=jaT5cJ7%2FVNEHDwJ4iUCDugKUQTY%3D",
+      "intro": "李猛和母亲相依为命，母亲辛苦务工维持生计，这份家境让他在学校时常遭受他人恶意刁难。一次对方当众肆意欺辱，他一时冲动引发冲突，因此被迫退学。走投无路的他前往莞东寻找母亲，抓住机遇踏实打拼。母子二人同心协力，一路攻坚克难，凭着自身的坚持与努力，闯出属于自己的一番事业，让曾经轻视他们的人刮目相看。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7719818890854812696",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 85
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7719832545164004376",
+      "standard_title": "分荒地当天我从地里挖出一条龙",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全82集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/c0087f9a8520a33637557b5834875f9f~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802902256&x-signature=9Gl1aGhB4f7nHZQmNm1haqr2R84%3D",
+      "intro": "穷村痴傻青年林远遭村长恶意算计，意外觉醒黄金瞳，收获可鉴宝估值、修复古物等奇特能力。他从荒地挖出珍品青花瓷开启转变之路，接连古玩捡漏、玩转古董界，在诸位红颜帮助下身价暴涨。途中屡次挫败贪心村长与倭国奸商的阴谋，于世界古玩大会凭顶尖眼力，破倭人计谋、追回流失国宝，凭借一身本事立足古玩界，收获良缘，成为守护国宝的传奇人物。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7719832545164004376",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 82
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7719884343832742937",
+      "standard_title": "八零村花相错亲嫁对人",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全64集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/323cc150fd3db10f29596ab69e12a44b~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802902257&x-signature=FQjJDRu8UytC6QHHsuou7jhBdAo%3D",
+      "intro": "叶知秋出嫁那天才发现，自己要嫁的人，和之前见的那个，不是同一个。婆家没有多解释，娘家也没有给她退路。叶知秋大闹了一场后没有认命，凭借糖炒栗子闯出一片天地，日子越过越红火。而当初那个她误嫁的人，也在一次次危机中挡在她身前，为她遮风挡雨。两人误会逐渐消弭，一切携手继续新生活。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7719884343832742937",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 64
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7720095311246396440",
+      "standard_title": "史前传承透视医王第三季",
+      "aliases": [
+        "史承透视医王",
+        "史承透视医王3"
+      ],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全125集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a7c1d057a507ea2d87c27e63afcc0597~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1802900669&x-signature=QSFhkAlec8apYoH8pF055WqZTH8%3D",
+      "intro": "吴北自卫却反被判重刑、含冤入狱。谁料一滴血竟意外激活了祖传十三代的玉佩——史前传承就此觉醒！医、武、巫、阵四门绝学，外加一双能透视事物、看破邪祟的“维度之眼”，一股脑全装进了他脑子里。两年后，吴北出狱，就在他一路开挂、志得意满之时，山腰上一道红衣残影悄然掠过——长剑出鞘，一片落叶应声分成两半。那个红衣女子，究竟是谁？他的传奇，才刚刚开始。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7720095311246396440",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 125
       }
     }
   ]
