@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-24T00:11:51",
-  "total": 5298,
+  "updated_at": "2026-12-24T06:11:08",
+  "total": 5299,
   "items": [
     {
       "source": "hema",
@@ -138429,6 +138429,31 @@
       ],
       "raw": {
         "episodes": 60
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/player/7673056752958458942",
+      "standard_title": "好雨知时节",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全89集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-novel.byteimg.com/novel-pic/05438bf540034a849cd2dbd3a28db8cd~tplv-shrink:640:0.image",
+      "intro": "“你老婆和我老公在一起有一段日子了”时穗得知丈夫出轨的第二天，她带着证据找到宋知节，当面揭发了他妻子与自己丈夫的私情。两个被背叛的陌生人，因为同一场背叛，就此相遇，从此踏上了一场宛如春雨一般互相温暖互相救赎之旅。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/player/7673056752958458942",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 89
       }
     }
   ]
