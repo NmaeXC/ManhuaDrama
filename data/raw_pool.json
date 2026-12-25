@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updated_at": "2026-12-25T12:12:02",
-  "total": 5457,
+  "updated_at": "2026-12-25T18:10:54",
+  "total": 5507,
   "items": [
     {
       "source": "hema",
@@ -142555,6 +142555,1256 @@
       ],
       "raw": {
         "episodes": 500
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7218815382545501236",
+      "standard_title": "妹妹的奋斗旅程",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全44集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d8003f4b9d9fdc218476b2374e455a5a~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377420&x-signature=Hy3oxj8KZQORmAqV6EWTOpkY8Hg%3D",
+      "intro": "妹妹因长相丑被家人嫌弃，常受不公平对待却仍善良。机缘巧合嫁入豪门，起初不安，后得丈夫无尽宠爱。在被宠中妹妹未迷失，利用资源提升自己，注重外表与修养，还参与慈善。随着成长转变，家人看到她价值，反思后与她和解。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7218815382545501236",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 44
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7218827361272204346",
+      "standard_title": "沉醉",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全30集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f8c76ddfe3cf5acbf129677d07a9f81b~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377420&x-signature=uZZDBYE78GUv%2BVx8zHR%2BnOKcTnY%3D",
+      "intro": "东北乡下爱情故事，嫌贫爱富一家人给女儿找对象。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7218827361272204346",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 30
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7219294983319194664",
+      "standard_title": "天开景运",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全56集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/49f2651c4ce25bd4a1a812340c65c23a~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377421&x-signature=M2yNKcJbH9ICfY0XXK5%2BAO%2BO0mw%3D",
+      "intro": "陈雪情，一位隐藏身份的美女总裁，十年后以普通人的姿态回村，却遭遇亲戚们的冷嘲热讽。面对曾经熟悉的家人变成势利眼，陈雪情选择隐忍不发。当亲戚们开始贬低她的妹妹时，陈雪情的怒火被点燃。端午家宴即将开始，陈雪情决心揭开自己的真实身份，用实力碾压那些曾经看不起她的人。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7219294983319194664",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 56
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7220263301651893286",
+      "standard_title": "论心不论迹",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全25集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/adb1c2f209146fb01d7839fbe8ebc534~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377421&x-signature=IabqblCVFozwx9TPhBYKcQYz2I0%3D",
+      "intro": "兄弟之间为钱 对老爷子彩票中奖前后区别对待",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7220263301651893286",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 25
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7220263301668670476",
+      "standard_title": "我老婆是个大人物",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全16集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7d8749696e46c4106c5a759759f84f69~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377422&x-signature=RHoJBHe%2BDL%2FxJaPtJ5eDWjp0zMc%3D",
+      "intro": "老婆开车回家 突发意外 发生交通事故 却遇到蛮不讲理的车主",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7220263301668670476",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 16
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7220640543217290272",
+      "standard_title": "何处为家",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全28集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/e0ae2a204262e6743e7eae026393dc62~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377422&x-signature=ts%2Fx%2BbjYEUu0sMHhWmJQpxhxntc%3D",
+      "intro": "老公出轨 知情人故意告诉房间 老婆发现后搜集证据，一纸诉状，老公净身出户",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7220640543217290272",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 28
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7221128680343342084",
+      "standard_title": "惹上国民校草",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全32集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/d677a664e62838be12d850c1bdb30788~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377423&x-signature=ZegYuHNa8cHAixbRIAwuRVRehFg%3D",
+      "intro": "校园里来了个神秘转学生高泽亮，他的帅气外表瞬间引爆全校少女心。谁料美女主角与他意外相撞，一场乌龙让两人结下梁子。高泽亮的冷漠态度激起女主的好胜心，她决心征服这位高冷校草。然而，命运弄人，一系列意外事件不断将两人推向对方。从互不相识到被误认为情侣，从针锋相对到暗生情愫，这对欢喜冤家的故事让整个校园都沸腾了。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7221128680343342084",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 32
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7221512297389231162",
+      "standard_title": "我依然爱你",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全19集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/1fb475d46c367fac867645842fbe68d7~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377424&x-signature=F%2BwCytRCp0Io664143XaArLPI1M%3D",
+      "intro": "女子嫌弃老公穷竟攀上高枝，谁料背后原因竟是这样，他该如何选择？",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7221512297389231162",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 19
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7221527263005641786",
+      "standard_title": "半世尘烟",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全21集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/c119c19cba8054e47f5636bfade63b28~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377425&x-signature=%2BXbp2KO3TWYDZlqaG6X6PQhOeTc%3D",
+      "intro": "董事长回国后接管集团公司，不料公司内部竟如此黑暗",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7221527263005641786",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 21
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7221746489238752267",
+      "standard_title": "肆承尘归",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全111集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/b70d61c6ca474d08e7b1ccccddfc7f97~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377425&x-signature=dp%2Bzj4SDBehIBY%2BWe%2Fwqk4Lwh5k%3D",
+      "intro": "因为家族巨变，他入赘恩人家报恩，结婚当天被龙庭召回离开，谁料众人以为他逃婚，等他功成名就赶回来，发现恩人已离世，妻子被逼嫁人，自己隐藏身份归来备受白眼，他不再忍耐，解决小人的同时，弥补妻子，最终抱得美人归。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7221746489238752267",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 111
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7221831510096088097",
+      "standard_title": "且行且歌",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全99集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6979d4cad92ecd5cc3277cd0ea4bd4fa~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377426&x-signature=ZuS%2B1VBkaM0lmAz%2FZCr%2BrRz4v1U%3D",
+      "intro": "叶开是一个穷困潦倒的打工人，在工地被包工头侵占工资并扔出工地，走投无路的叶开去当铺卖自己的贴身玉佩，却被发现他正是首富家丢失多年的儿子，从此叶开从摆烂的人生走向人生巅峰！打脸曾经看不起他的包工头和老同学…...",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7221831510096088097",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 99
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7221831510788148262",
+      "standard_title": "和光同尘",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全100集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/efffae52bc4d8540edee083940dad0b8~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377426&x-signature=lbVp7wX3qFXxEYhbe2U5s%2FPKueo%3D",
+      "intro": "玉手神医楚啸天因一场阴谋失手致人死亡，被废右手逐出圣医堂，沦为赘婿。三年来，他隐忍不发，甘愿做个\"废物\"。然而，当妻子周若若遭遇危机，楚啸天毅然挺身而出，展露惊人医术。他用左手施针救妻，不惜损耗寿命。随着真相渐渐浮出水面，楚啸天决心重振雄风，一边暗中帮助周家度过难关，一边谋划复仇大计。面对重重阻碍，他能否守护挚爱，洗刷冤屈，重返医界之巅？",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7221831510788148262",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 100
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7221831513027906571",
+      "standard_title": "山不让尘",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全93集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/72dc74e0df54430d4ff61b00f7865b6e~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377427&x-signature=bam4xHbhXq0M2nqTHmgIn3LrfRc%3D",
+      "intro": "他是人人敬仰的万王之王，一方天地尽在其掌控，却为了兄弟，甘愿做个小小的上门女婿，受尽屈辱。为了履行承诺，做个普通人护老婆周全。奈何危机频现，无奈之下只得展露真身，以无敌之姿，为妻荡平艰难险阻，重铸安宁。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7221831513027906571",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 93
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7231394787578874917",
+      "standard_title": "你的眼睛我的世界",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全22集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/72afd5aeed39c68d06a731b7c123cf44~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377427&x-signature=nD%2FFFiky1M%2FWSTXBhLm8HPvkuP4%3D",
+      "intro": "盲人调香师方泽与小偷苏晴的相遇，如同命运的安排。一次意外的亲吻，竟让方泽短暂重获光明，两人的关系由此变得微妙而复杂。苏晴承诺成为方泽的眼睛，带他\"看\"世界，却不知自己已悄然闯入他的心扉。然而，随着方泽真实身份的揭露，两人的感情面临重重考验。家族恩怨、身世之谜、幕后阴谋，层层迷雾笼罩着这对恋人。方泽能否调制出让苏晴\"复明\"的\"听音\"香水？两人的爱情又将何去何从？",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7231394787578874917",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 22
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7249577044718128161",
+      "standard_title": "财神落难记",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全80集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/f30ffedc856c5835de61bfa0d94f2453~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377428&x-signature=mNN7mOR1YeycLbC9KyAWD3O5oUc%3D",
+      "intro": "因财神（黄恩浩）乱赐钱财，数位穷人一瞬间收巨额财富后暴毙而亡。死后集体状告财神，天帝大怒，将财神抹去记忆，贬下凡间，待体会到财神职位真谛，回归天庭。福神与财神交情甚好，下凡前偷偷交给财神黄符，待财神走投无路之际便能相救于他。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7249577044718128161",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 80
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7254869152794414140",
+      "standard_title": "重启黄金年代",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全88集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6a07381a4b08d5168a1701743e199f29~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377429&x-signature=TTdbLKr4mS%2BJ8S%2Baa7dswSdLy6k%3D",
+      "intro": "苏辙努力打拼挣下万贯家业，家业却被深爱的妻子送给了奸夫，也就是他曾经的好兄弟李天新。二人不仅联手掏空苏辙家产，还绑架了苏辙母亲要求苏辙顶罪，最后，丧心病狂的二人直接放火烧死了这对母子掩盖罪证！谁知一睁眼，苏辙竟回到了婚礼当天，这一次，他要让这两个人付出惨痛的代价！",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7254869152794414140",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 88
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7255706442290695226",
+      "standard_title": "夜少追妻路漫漫",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全100集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/2d9097883bcae3f10cc8eb343098cde8~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377429&x-signature=WlBfcJDjsys6bcEP1857ezkdDgw%3D",
+      "intro": "苏半夏在夜陌尘受伤昏迷贴身照顾，却被养妹冒认功劳。夜陌尘因此认错人，阴差阳错苏半夏和夜陌尘一夜缠绵被撞见，两人因此结婚。然而因为养妹的设计，苏半夏被误会毒死了婆婆，被陷害出轨，被迫换眼角膜给养妹，被丈夫厌恶误会。在所有人以为苏半夏被烧死后，她带着孩子强势回归，拆穿养妹阴谋，还清自己清白，与夜陌尘解除误会，最终苦尽甘来，事业爱情双丰收。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7255706442290695226",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 100
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7261551002740853794",
+      "standard_title": "美女总裁的贴身狂龙",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全85集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/485fd8863c6e5811a646c86e680e04f5~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377430&x-signature=6AlI8HpHm7UiUmqTfkE1z%2Ft88GU%3D",
+      "intro": "李小天，一个看似平凡的保镖，却隐藏着不为人知的战王身份。当他成为美女总裁苏澜的贴身保镖时，一场惊心动魄的商场博弈与江湖恩怨悄然展开。面对虎视眈眈的敌人，李小天运用超凡实力，多次化解危机。然而，随着苏家将军令的秘密浮出水面，一场牵涉国际势力的阴谋逐渐显露。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7261551002740853794",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 85
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7262233964192992313",
+      "standard_title": "护国龙婿",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全104集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a6aeb3575077769c23145f03457be561~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377430&x-signature=M6TrUi0EYbRlQHemSqVfK8SoE8g%3D",
+      "intro": "镇北王周天阳在大战前惨遭前女友和徒弟赵无双背叛，沦为废人。他在逃离困境时遇到了吴小倩。吴小倩的妹妹为避免嫁给潘家少爷，与江辰在一起并生了孩子。八年后，江辰醒来后与吴小倩结婚。周天阳对前女友和赵无双展开报复行动。在历经重重困难和挑战后，江辰、吴小倩以及他们的孩子一家三口幸福地生活在一起。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7262233964192992313",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 104
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7272205636480273420",
+      "standard_title": "只为守护你",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全89集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/14092eb39a62a5e18573dc8daa0b83e6~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377431&x-signature=QeRdwD3tCj59IrB8dtnTs13bo5g%3D",
+      "intro": "小女孩的一通求救电话，让失踪多年的陆锋突然回归都市，外人只知他是破产的谢家大少，是个抛妻弃子的废物，却不知道他早已成为顶尖之王，执掌百万大军！顶级战神回归，誓要护住妻女，哪怕掀起血雨腥风，也绝不退让半步。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7272205636480273420",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 89
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7272212622382992444",
+      "standard_title": "天枢神君",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全80集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ff722e493ea5133e6fc23655df82ff58~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377432&x-signature=2CIxV6isoWu2yYn3p%2FN0rGayCwQ%3D",
+      "intro": "一场意外的邂逅，让秦昊与韩芸汐命运交织。表面上，秦昊只是韩芸汐的贴身保镖，但他的真实身份却是传说中的天枢神君。为保护韩芸汐，秦昊不惜与汤家大少汤昊东对抗。随着秘密逐渐揭开，韩家野心暴露，而天枢神殿的力量也浮出水面。秦昊决心夺回属于自己的一切，同时解决与汤家的恩怨。在这场权力与爱情的博弈中，秦昊能否守护韩芸汐，重振天枢神殿的荣光？",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7272212622382992444",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 80
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7275167801252252712",
+      "standard_title": "渣爹总想和我抢妈咪",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全100集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ea9e3e7ebf92bd68bd37b69191006633~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377433&x-signature=Q3TsY0GlrXZDriyGPNDX11AnoHQ%3D",
+      "intro": "夏晚晴怀胎之际，被家里收养的妹妹夏晚艺陷害，被未婚夫霍谨笙误会为撞断他妹妹双腿的元凶。无法解释的夏晚晴独自生子，生下一对双胞胎，她本想带着孩子销声匿迹，无奈女儿病弱，她只好留给霍谨笙照顾。三年后，夏晚晴回国，并意外地再次与霍谨笙产生交集！",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7275167801252252712",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 100
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7278889015120497701",
+      "standard_title": "冷风不借你",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全100集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/904e9b4d4c5959916121abb1df7dec67~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377433&x-signature=HGbzvMq7DUrOVnArvpOXWwRfF9E%3D",
+      "intro": "孟繁落为逃避骚扰，谎称是冷氏集团总裁冷夜凌的女友。阴差阳错下，她与真正的冷夜凌发生一夜情，随后远赴国外。五年后，孟繁落带着儿子回国，却陷入财务困境。聪明可爱的儿子小乐意外闯入冷氏集团，与冷夜凌相遇。冷夜凌惊觉小乐与自己相貌神似，开始追查真相。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7278889015120497701",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 100
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7288921861440670756",
+      "standard_title": "乡野逍遥道仙",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全55集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/6912bf52abc993abc95433abf3ad0ac4~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377434&x-signature=CNWgYPqpzXNMYOjWboSq94Lvlg4%3D",
+      "intro": "男主宋小康提着蛋糕回家撞见自己的妻子背叛自己，气愤至极，正要出手反击，谁料被人阻拦。直到这个时候，宋小康才看清妻子的这些行为是被自己丈母娘默许的。宋小康在遭受几人的侮辱之后，一辆轿车停在了几人面前，一个美女从车上下来，她称呼宋小康为少主……",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7288921861440670756",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 55
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7291855769534729279",
+      "standard_title": "美女总裁的护花高手",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全71集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7d0856b0aacc7412751b11285020d855~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377435&x-signature=kdxcmgbXtYZlxM%2B1XZCa3clIhYM%3D",
+      "intro": "龙国守护神龙卫化身小小保安陈放守护在未婚妻顾倾城身边，凭借自己的背景和学识帮顾倾城解决了不怀好意的追求者，还帮顾倾城坐上了顾氏集团董事长的位置，二人日久生情顺利完婚。但天罗集团少爷罗天浩对顾倾城紧追不放，使出各种手段威逼顾倾城嫁给他，顾倾城誓死不从，最后陈放亮明自己的龙卫身份，狠狠惩治了罗家父子，和顾倾城相守在一起。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7291855769534729279",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 71
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7291855771044678696",
+      "standard_title": "亿万赘婿",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全116集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7c245e7caff4d6b2fdaaee95e175fb07~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377435&x-signature=wgNsP1aWcKThxkPWyWXBtDIHjdA%3D",
+      "intro": "张天豹本是全城首富之子，但因被赶出家门入赘杨家，过了三年憋屈的赘婿生活。如今他继承了千亿资产，却突然得知妻子为拒绝刘德飞的逼婚要跳楼。首富冲冠一怒，决定让伤害自己妻子的人通通付出代价。看赘婿如何逆袭翻身，智斗丈母娘，帮助妻子坐稳家主宝座！",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7291855771044678696",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 116
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7293780712677706815",
+      "standard_title": "半生残爱情不许",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全101集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/94c681bf13b53d6ae55ff3c3b916cf26~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377436&x-signature=youK619ArNjP4wJA13m7YWCjTOs%3D",
+      "intro": "池樱，纵使你有千般不好，万般辜负，你始终是我最爱的人……",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7293780712677706815",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 101
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7297159804747779113",
+      "standard_title": "换脸归来我让总裁跪地求饶",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全100集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/9437f3b2bda2bad4b7779070f8d4b996~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377436&x-signature=UKiTKH75%2B4FNxIL%2BVdi64IaHdHk%3D",
+      "intro": "林美如遭遇丈夫陆泽和自己妹妹的背叛，被推下悬崖后奇迹生还。她化身江笑笑，以律师身份重返昔日生活圈，展开复仇计划。面对陆泽的误解和质疑，江笑笑努力证明自己就是林美如，但DNA鉴定结果却与她的宣称相悖。随着真相逐渐浮出水面，陆泽内心开始动摇，而江笑笑则坚持寻找能证明自己清白的关键证据。在爱恨交织、真相与谎言难辨的迷局中，林美如能否成功洗刷冤屈，重获丈夫的信任与爱情？",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7297159804747779113",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 100
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7297181499671972927",
+      "standard_title": "天才相师混都市",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全99集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7653ee8918a91fc73f55efefc3a828ed~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377438&x-signature=M9TQs7SQA%2B%2FFsZlyLGE%2FgZFFZEY%3D",
+      "intro": "花都大相师吕行之的孙子吕良因命格特殊，吕行之临死之前封掉吕良的记忆，为其避劫挡煞，吕良化作痴傻与母亲蜗居在城中村中，被混混刀哥欺辱，偶然之下解开封印，其时未婚妻赵星月嫌弃吕良痴傻，欲违反婚约，上门退婚，青梅竹马的儿时好友沈素心上门解围，并提出和吕良结为夫妻，曾为痴傻的吕良恢复记忆，打恶少，斗龙堂，调查爷爷吕行之和父亲的死因，凭借一身通天相术，破邪煞，改风水，惩恶扬善，最终成功为爷爷和父亲报仇雪恨。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7297181499671972927",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 99
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7298247295093443638",
+      "standard_title": "为她流泪到天明",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全44集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ad189eadad22a46dd31311739cdb498e~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377438&x-signature=6cbEFHudQj5%2Bd%2BSCjFTiYNLevg8%3D",
+      "intro": "洛清婉与司瑾渊结婚五年，因司瑾渊妹妹的死引发的误会，司瑾渊开始疯狂报复洛清婉。司瑾渊利用离婚要挟，让洛清婉放弃事业，洛清婉父亲的集团公司也被司瑾渊转送给了宁菲菲，洛父因此被气成了植物人。洛清婉再也无法承受来自司瑾渊的报复，签下了离婚协议书。洛清婉离开后，司瑾渊猛然发现妹妹的死是一场意外，自己误会了曾深爱的妻子，想再把她追回来的时候，洛清婉身边已经出现了另一个男人。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7298247295093443638",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 44
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7298248812353555471",
+      "standard_title": "如果爱可以重来",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全48集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a42ba7a050ba3b9147bd4c6ded2532de~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377439&x-signature=PwHumiZ1i3hvv5%2BCtwTHHOks17o%3D",
+      "intro": "许稚第一次见贺墨寒，就爱上了这个阳光少年，之后终于嫁给他，可是贺墨寒却不爱她。后来贺墨寒小师妹叶思若去世，许稚入狱，贺墨寒和许稚离婚。五年后，许稚出来，面对曾经伤害自己的贺墨寒终于心灰意冷。而等到许稚跳楼自杀，死去的叶思若忽然出现，贺墨寒才发现自己一直误会着许稚。他找了一个长得跟许稚一模一样的女人，来替代这份感情，然而他不知道，这个叫许小诺的女人，内在的灵魂就是许稚，面对贺墨寒的追求，她不为所动。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7298248812353555471",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 48
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7301269353549270067",
+      "standard_title": "重生前妻太难追",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全100集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/cc1dc838d9fd803fa0a4a45cf25fc60b~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377439&x-signature=DkBI3dGLcviAiBfU0o152OwIjp4%3D",
+      "intro": "杜夏音躺在病床上奄奄一息时，冷宸星只愿她早点死。杜夏音重生后，决定不再喜欢冷宸星，她的冷漠却让冷宸星重新点燃对她的兴趣。杜夏音报复了渣爹和继母，又打了冷宸星的白月光，在事业上也做的风生水起，成为首屈一指的女总裁。冷宸星也在与杜夏音的相处中，热烈地爱上她，几经波折的追求后，杜夏音终于重新对冷宸星敞开心扉，两个相爱的人决定永远守护对方。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7301269353549270067",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 100
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7301539661506153524",
+      "standard_title": "狂龙重启",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全80集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/56312ba35607e2f072e33e8c01faca85~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377440&x-signature=HX4U4UQpsS3Y2Id6IbVjKiELdn4%3D",
+      "intro": "林浩天被自己最信任的兄弟何飞算计，在生死关头时，孟静婉为了救他答应了何飞的无耻要求，最后掉下高楼，一尸两命。获得重生机会后，他潜心修炼，成为闻风丧胆的狂龙尊上，这一次他发誓要努力保全自己所爱之人，不再让悲剧重演……",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7301539661506153524",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 80
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7301574532223994943",
+      "standard_title": "战神月小姐",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全50集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/95486bc6f75fcb2dfc1063ee7570d1ba~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377441&x-signature=YKVdz0xibOfrcp27XByheIIaJHk%3D",
+      "intro": "十年前陈家长女被陷害，在妹妹帮助下逃出家族，十年摇身一变成为了叱咤风云的女战神，她单枪匹马强势回归，横扫家族，谁说女子不如男！",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7301574532223994943",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 50
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7301622490650905651",
+      "standard_title": "陆少归来",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全83集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ba971637b73da38e8e50fe9d5240908d~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377441&x-signature=wW%2BGLN2xlU5ATSgAEehEDJwjRMY%3D",
+      "intro": "五年前，陆鸣失手推倒堂哥陆源，导致陆源死亡，陆家绝情地抛弃了陆鸣。五年后弃少归来，陆鸣成为乾坤集团总裁，发现陆源之死竟另有隐情，誓要自证清白。同时，陆鸣发现妻子也一直在为自己讨公道，商海浮沉中，陆鸣洗清了冤情，与妻子破镜重圆。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7301622490650905651",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 83
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7304853523982715930",
+      "standard_title": "重生后被死对头宠上天",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全100集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/7f27f714cdfd0fcf74700b3b27e8a056~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377442&x-signature=ledyn9TZe9nQBz%2BbahFxrnETivI%3D",
+      "intro": "许夏重生三年前，父亲尚在人世，一切悲剧未曾发生。她决心改写命运，对曾经伤害她的人展开复仇。然而，命运弄人，她不得不向昔日死对头凌司寒求助。凌司寒冷酷无情，却在许夏危难之际出手相助。两人从针锋相对到携手共进，许夏逐渐发现凌司寒不为人知的一面。面对家族危机、商业阴谋，许夏能否在凌司寒的帮助下夺回家族产业？而这段始于利用的关系，又会走向何方？",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7304853523982715930",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 100
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7306814545438182441",
+      "standard_title": "豪门独宠",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全67集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/ef7b1fa00e22132f345988589ed5e75c~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377443&x-signature=iPPPRLLlChytetLGYcvpjlQTcS0%3D",
+      "intro": "故事讲述了一个普通女孩与豪门继承人之间的爱情故事。主人公因为某种原因被豪门家族看中，成为他们独一无二的宠爱对象。她面对家族复杂的权谋和争斗，同时也享受到了豪门独特的待遇与关爱。然而，她必须用智慧和勇气去面对种种挑战，以保护自己和自己所爱的人。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7306814545438182441",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 67
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7310063579393166370",
+      "standard_title": "直男改造计划",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全50集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/db3b418846a6bf841488b3f0f66e9b79~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377444&x-signature=LVHhNGzED7nbeBApAVZkL0iUA1E%3D",
+      "intro": "女主沈鸢是一个生性善良的网络主播，被男友季鸣无情抛弃，投奔好闺蜜多多。季鸣是一个二线歌手，为了大火抛弃沈鸢选择了与富家女杨茜交往。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7310063579393166370",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 50
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7310063585487490048",
+      "standard_title": "霸道校草的冰川女王",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全44集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/cd7ac982d1634c4b47d583135ebe61c5~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377444&x-signature=CP%2BEl5%2FrUQcI%2B5xE1TtA4J5YqZA%3D",
+      "intro": "家族第一的萧雪儿和家族第四白沫以特优生的身份进入帝诺学校，却被李萱萱处处针对，萧雪儿在顾雨辰的帮助下都巧妙化解。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7310063585487490048",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 44
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7310063585873366070",
+      "standard_title": "校草身上有条龙",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全45集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/b3559ca7d8fb3a46bef407762c2d704b~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377445&x-signature=4qQP%2FlYGMb%2ByH42GEHVHr9%2BDGnA%3D",
+      "intro": "身负特殊使命的转校生洛樱璃，为寻找龙族传人，化身戏精少女，乔装各种身份在校园里 “骚扰” 男生，只为触发对方的龙族血脉反应。可全校只有高冷校草墨厉琛，始终不为所动，还极度回避女生触碰。这反常的举动，反而让洛樱璃认定他就是目标。随着两人交集渐深，她不仅揭开了墨厉琛来自龙族的秘密，更发现自己也拥有瞬移超能力。两人一边上演暧昧搞笑的校园日常，一边联手对抗反派阴谋，最终解开身世之谜，走到了一起。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7310063585873366070",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 45
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7310069349811751986",
+      "standard_title": "遗憾遇见你",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全20集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/0f60babf9ab80b4479e081e5572efce1~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377445&x-signature=zK639nmWsBCsNTjohD7wA4zB63g%3D",
+      "intro": "开学第一天，孟瑶抱着书走在教学楼，迎面撞倒了拿着篮球没看路的子旭，怀中书本洒落一地，子旭帮忙捡书，随后两人看着对方离开的方向，心中升起莫名好感。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7310069349811751986",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 20
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7311201311255432201",
+      "standard_title": "妙手乡医",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全79集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/a208b3078f6ae346840b5392f1ad1c6d~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377446&x-signature=2NmmdLHiFddN0%2B052uSzMb8nb6g%3D",
+      "intro": "农村小伙金叶昏迷三天后奇迹苏醒，体内竟觉醒了神秘的助医系统。从此，他不仅拥有了金刚不坏之身，更成为了一名医术高超的神医。面对村里的各种刁难和威胁，金叶凭借系统赋予的能力和自身的智慧，一步步化解危机。他不仅成功进入村医务所工作，还凭借精湛的医术赢得了村民的信任。这个平凡的乡村，因为金叶的到来，即将掀起一场惊天动地的变革。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7311201311255432201",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 79
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7319356871943392295",
+      "standard_title": "穷女儿富女儿",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全18集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/530c35d437acadd72d5a171b8a270db1~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377446&x-signature=LyDU1SGiY7aZXOpBlUHgyiLYGkA%3D",
+      "intro": "小美的母亲嫌她穷，又说她老公没出息，处处刁难她们，她该怎么办？",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7319356871943392295",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 18
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7322336615915867198",
+      "standard_title": "机长大人离婚请签字",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全30集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/0384669074bce9c5023693ceb5c1c1b8~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377448&x-signature=NSQgTHSr4ECulaNy%2B4AISvXnnsc%3D",
+      "intro": "凌之墨的白月光苏瑾玥归来，他便对乔念初冷淡。苏瑾玥使坏撤其晋升、调其机组，实则怀着凌之墨哥哥的孩子，可凌之墨沉默，致乔念初误会欲离婚。乔念初怀孕时凌之墨失联，她跳机幸存但失子，又逢凌之墨被苏瑾玥叫走，心冷离婚。后苏瑾玥阴谋败露，凌之墨竭力挽回，终使二人破镜重圆。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7322336615915867198",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 30
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7322336637331967038",
+      "standard_title": "爱你的第四个冬夜",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全30集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/206938f1fdd7420623bc464b6dca92d9~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377447&x-signature=wYH21obaDjILNtIEYjAc7aAZ%2F8A%3D",
+      "intro": "顾寒辰和恋爱三年的女友苏静怡分手，对方不辞而别，他赌气娶了叶晚秋。叶晚秋期待能用自己的温柔捂热顾寒辰的心。即使被顾家人当成女佣，即使顾寒辰从未给过她半点温情，她也无怨无悔。可顾寒辰前女友的回国，彻底粉碎了她的希望。叶晚秋黯然写下离婚协议，愿意放顾寒辰自由。四年无爱的婚姻，她是真的累了，而在她缠绵病榻时，顾寒辰正和前女友甜蜜。剧痛中，叶晚秋缓缓闭上眼睛。“顾寒辰，要是从没认识过你就好了。”",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7322336637331967038",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 30
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7322336677093968958",
+      "standard_title": "恋恋长空",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全28集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/8c35c3c709a036535f546a839df5925a~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377449&x-signature=wYVjy6uI%2FJ%2B1Hzm6FI05ezOBwdw%3D",
+      "intro": "林蔓与傅远川因一次聚会意外睡在一起后结婚，婚后三年，两人一直相敬如宾，傅远川的爱从不宣之于口，林蔓也因此在这段关系里如履薄冰。林蔓长期劳累患有脑神经压迫，需要休养，傅远川意外得知林蔓的病情，让林蔓停飞，安排暗恋傅远川的夏唯安，接替林蔓负责的航班，林蔓却因此误会傅远川喜欢的是夏唯安。与此同时，傅远川将买给林蔓的戒指落在了夏唯安车里，夏唯安戴上戒指四处炫耀，林蔓误会傅远川已经跟夏唯安求婚，决定最后跟傅远川一起旅行一次，然后彻底放开他...旅行途中，傅远川丢下林蔓回去工作，林蔓独自晕倒在酒店，幸亏遇到了自己的主治医师陆泽，在陆泽陪伴林蔓治疗的时候，傅远川由于担心林蔓，也找了过来...",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7322336677093968958",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 28
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7322337267748457534",
+      "standard_title": "拜托了顾总别爱我",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全30集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/8cc61dcbf4afe67937653ac3837888d0~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377449&x-signature=DXLsvy%2BoyUl3kp5O0lM0ZEJ6j8Y%3D",
+      "intro": "大学时，顾靳默与夏云汐相恋，却遭顾夫人反对，顾靳默患病后，顾夫人以命相逼，夏云汐无奈说狠话离开。她受林宇明资助出国深造，归来任职林氏，首个合作对象竟是顾靳默。顾靳默怀恨报复，夏云汐又逢他与薛可人亲密、深夜同行被曝光的舆论风波。顾靳默的冷漠让夏云汐心冷，最终选择离开，而此时顾靳默才惊悉当年真相，只剩满心懊悔。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7322337267748457534",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 30
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7324654865144089662",
+      "standard_title": "傅总别虐了阮小姐她已深爱",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全60集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/71d2d094bd856ce6e0894a5f9d47660c~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377450&x-signature=%2F94buHk9TZJwBgSNZynCO%2B85Vv8%3D",
+      "intro": "阮新伊因毁容而失去婚约，妹妹阮洁儿取而代之即将嫁入豪门。婚礼前夕，阮新伊意外邂逅神秘男子傅御琛，命运就此改变。傅御琛不仅帮助她重返上流社会，更宣称她是自己的女人。与此同时，傅源洲与阮洁儿的婚礼筹备却暗流涌动。两对新人的命运如何交织？豪门婚姻背后又隐藏着怎样的秘密？",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7324654865144089662",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 60
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7324655301355916350",
+      "standard_title": "真心撞爱迷途",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全80集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/5d959ab59f496067e656a798bab8e13f~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377450&x-signature=OREdk950uuGNf8ONv2FB3uZvncA%3D",
+      "intro": "舒悦用计让付煜宁以为自己是他的救命恩人，还让付煜宁误会自己妻子江雯雨心性恶毒，婚后一直折磨她，甚至送她去夜场上班。江雯雨在经历了一系列的摧残后决心复仇，先是强势归来先在宴会上打脸舒悦，揭穿她的面目，后又勾引付煜宁，让他与舒悦离心。但是舒悦心狠手辣，在仓库打伤了女主的弟弟张辞墨，并断了他的手。虽然周围的人都劝女主不要为了复仇放弃自己的生活，但女主还是无视法律完成了自己的复仇，最后离开了本国。",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7324655301355916350",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 80
+      }
+    },
+    {
+      "source": "hongguo",
+      "source_url": "https://hongguoduanju.com/detail?series_id=7327961916792376382",
+      "standard_title": "繁星点点为谁明",
+      "aliases": [],
+      "record_no": null,
+      "actors": [],
+      "tags": [
+        "全100集"
+      ],
+      "is_ai_drama": false,
+      "cover_url": "https://p3-reading-sign.fqnovelpic.com/novel-pic/38a5d282c77fe05651fbb32fcb60ce27~tplv-81nmtwyey9-superreso-aifit:1200:0.image?lk3s=253f70db&x-expires=1803377452&x-signature=Yg7jYpPEOzb5HSyGRl10UonImyk%3D",
+      "intro": "时繁星与封云霆的婚姻走到尽头，却发现自己身患绝症。为了救治患病的儿子，她坚持怀孕以获取脐带血。然而，封云霆已对她失去耐心，甚至威胁永不离婚。当时繁星得知父母车祸真相时，封云霆却已有新欢。面对生命威胁和婚姻危机，时繁星独自承担着巨大压力。与此同时，一个关于父母车祸的惊天秘密被揭露，牵扯出一场精心策划的阴谋。时繁星能否在生命的最后时刻揭开真相，挽回失去的一切？",
+      "platform_links": [
+        {
+          "platform": "红果短剧",
+          "h5_url": "https://hongguoduanju.com/detail?series_id=7327961916792376382",
+          "scheme": null,
+          "valid": true
+        }
+      ],
+      "raw": {
+        "episodes": 100
       }
     }
   ]
